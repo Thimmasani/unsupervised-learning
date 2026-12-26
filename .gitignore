@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+
+# Assignment solutions, answer key and data generator: kept out of the shared repository
+**/instructor/

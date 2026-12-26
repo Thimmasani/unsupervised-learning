@@ -1,0 +1,6001 @@
+customer_id,true_segment
+C00000,Occasional premium
+C00001,Lapsing
+C00002,Bargain hunters
+C00003,Lapsing
+C00004,Occasional premium
+C00005,Occasional premium
+C00006,Loyal high-value
+C00007,Loyal high-value
+C00008,Bargain hunters
+C00009,Bargain hunters
+C00010,Loyal high-value
+C00011,Bargain hunters
+C00012,Bargain hunters
+C00013,Occasional premium
+C00014,Lapsing
+C00015,Lapsing
+C00016,Bargain hunters
+C00017,Lapsing
+C00018,Occasional premium
+C00019,Bargain hunters
+C00020,Lapsing
+C00021,Lapsing
+C00022,Occasional premium
+C00023,Lapsing
+C00024,Bargain hunters
+C00025,Occasional premium
+C00026,Occasional premium
+C00027,Bargain hunters
+C00028,Occasional premium
+C00029,Occasional premium
+C00030,Lapsing
+C00031,Lapsing
+C00032,Loyal high-value
+C00033,Occasional premium
+C00034,Loyal high-value
+C00035,Lapsing
+C00036,Lapsing
+C00037,Bargain hunters
+C00038,Occasional premium
+C00039,Bargain hunters
+C00040,Occasional premium
+C00041,Loyal high-value
+C00042,Lapsing
+C00043,Lapsing
+C00044,Occasional premium
+C00045,Occasional premium
+C00046,Bargain hunters
+C00047,Bargain hunters
+C00048,Lapsing
+C00049,Occasional premium
+C00050,Bargain hunters
+C00051,Bargain hunters
+C00052,Occasional premium
+C00053,Occasional premium
+C00054,Bargain hunters
+C00055,Lapsing
+C00056,Lapsing
+C00057,Bargain hunters
+C00058,Lapsing
+C00059,Lapsing
+C00060,Bargain hunters
+C00061,Loyal high-value
+C00062,Occasional premium
+C00063,Lapsing
+C00064,Loyal high-value
+C00065,Loyal high-value
+C00066,Bargain hunters
+C00067,Bargain hunters
+C00068,Lapsing
+C00069,Occasional premium
+C00070,Lapsing
+C00071,Loyal high-value
+C00072,Bargain hunters
+C00073,Bargain hunters
+C00074,Bargain hunters
+C00075,Loyal high-value
+C00076,Loyal high-value
+C00077,Loyal high-value
+C00078,Occasional premium
+C00079,Loyal high-value
+C00080,Bargain hunters
+C00081,Bargain hunters
+C00082,Loyal high-value
+C00083,Occasional premium
+C00084,Lapsing
+C00085,Bargain hunters
+C00086,Bargain hunters
+C00087,Lapsing
+C00088,Loyal high-value
+C00089,Loyal high-value
+C00090,Loyal high-value
+C00091,Loyal high-value
+C00092,Lapsing
+C00093,Bargain hunters
+C00094,Bargain hunters
+C00095,Loyal high-value
+C00096,Occasional premium
+C00097,Loyal high-value
+C00098,Lapsing
+C00099,Lapsing
+C00100,Lapsing
+C00101,Lapsing
+C00102,Occasional premium
+C00103,Occasional premium
+C00104,Bargain hunters
+C00105,Bargain hunters
+C00106,Bargain hunters
+C00107,Occasional premium
+C00108,Lapsing
+C00109,Loyal high-value
+C00110,Loyal high-value
+C00111,Occasional premium
+C00112,Lapsing
+C00113,Bargain hunters
+C00114,Bargain hunters
+C00115,Bargain hunters
+C00116,Bargain hunters
+C00117,Bargain hunters
+C00118,Bargain hunters
+C00119,Occasional premium
+C00120,Occasional premium
+C00121,Bargain hunters
+C00122,Lapsing
+C00123,Lapsing
+C00124,Occasional premium
+C00125,Bargain hunters
+C00126,Loyal high-value
+C00127,Lapsing
+C00128,Occasional premium
+C00129,Bargain hunters
+C00130,Loyal high-value
+C00131,Bargain hunters
+C00132,Lapsing
+C00133,Lapsing
+C00134,Lapsing
+C00135,Lapsing
+C00136,Bargain hunters
+C00137,Loyal high-value
+C00138,Loyal high-value
+C00139,Occasional premium
+C00140,Occasional premium
+C00141,Loyal high-value
+C00142,Occasional premium
+C00143,Lapsing
+C00144,Loyal high-value
+C00145,Lapsing
+C00146,Bargain hunters
+C00147,Lapsing
+C00148,Lapsing
+C00149,Lapsing
+C00150,Lapsing
+C00151,Occasional premium
+C00152,Bargain hunters
+C00153,Bargain hunters
+C00154,Occasional premium
+C00155,Bargain hunters
+C00156,Loyal high-value
+C00157,Lapsing
+C00158,Bargain hunters
+C00159,Loyal high-value
+C00160,Loyal high-value
+C00161,Loyal high-value
+C00162,Lapsing
+C00163,Occasional premium
+C00164,Bargain hunters
+C00165,Loyal high-value
+C00166,Bargain hunters
+C00167,Bargain hunters
+C00168,Loyal high-value
+C00169,Loyal high-value
+C00170,Loyal high-value
+C00171,Bargain hunters
+C00172,Bargain hunters
+C00173,Loyal high-value
+C00174,Bargain hunters
+C00175,Occasional premium
+C00176,Occasional premium
+C00177,Bargain hunters
+C00178,Bargain hunters
+C00179,Loyal high-value
+C00180,Lapsing
+C00181,Lapsing
+C00182,Loyal high-value
+C00183,Bargain hunters
+C00184,Lapsing
+C00185,Bargain hunters
+C00186,Occasional premium
+C00187,Loyal high-value
+C00188,Lapsing
+C00189,Lapsing
+C00190,Lapsing
+C00191,Lapsing
+C00192,Occasional premium
+C00193,Occasional premium
+C00194,Lapsing
+C00195,Lapsing
+C00196,Bargain hunters
+C00197,Bargain hunters
+C00198,Occasional premium
+C00199,Occasional premium
+C00200,Occasional premium
+C00201,Loyal high-value
+C00202,Occasional premium
+C00203,Bargain hunters
+C00204,Occasional premium
+C00205,Loyal high-value
+C00206,Bargain hunters
+C00207,Lapsing
+C00208,Lapsing
+C00209,Occasional premium
+C00210,Lapsing
+C00211,Occasional premium
+C00212,Lapsing
+C00213,Loyal high-value
+C00214,Bargain hunters
+C00215,Lapsing
+C00216,Bargain hunters
+C00217,Bargain hunters
+C00218,Loyal high-value
+C00219,Lapsing
+C00220,Bargain hunters
+C00221,Occasional premium
+C00222,Occasional premium
+C00223,Lapsing
+C00224,Bargain hunters
+C00225,Bargain hunters
+C00226,Occasional premium
+C00227,Bargain hunters
+C00228,Loyal high-value
+C00229,Lapsing
+C00230,Lapsing
+C00231,Occasional premium
+C00232,Bargain hunters
+C00233,Occasional premium
+C00234,Loyal high-value
+C00235,Loyal high-value
+C00236,Lapsing
+C00237,Bargain hunters
+C00238,Bulk buyer
+C00239,Loyal high-value
+C00240,Bargain hunters
+C00241,Bargain hunters
+C00242,Lapsing
+C00243,Bargain hunters
+C00244,Lapsing
+C00245,Bargain hunters
+C00246,Bargain hunters
+C00247,Lapsing
+C00248,Loyal high-value
+C00249,Lapsing
+C00250,Bargain hunters
+C00251,Lapsing
+C00252,Bargain hunters
+C00253,Lapsing
+C00254,Lapsing
+C00255,Occasional premium
+C00256,Lapsing
+C00257,Loyal high-value
+C00258,Occasional premium
+C00259,Bargain hunters
+C00260,Lapsing
+C00261,Loyal high-value
+C00262,Lapsing
+C00263,Occasional premium
+C00264,Bargain hunters
+C00265,Lapsing
+C00266,Occasional premium
+C00267,Lapsing
+C00268,Loyal high-value
+C00269,Occasional premium
+C00270,Lapsing
+C00271,Bargain hunters
+C00272,Bargain hunters
+C00273,Bargain hunters
+C00274,Occasional premium
+C00275,Lapsing
+C00276,Lapsing
+C00277,Lapsing
+C00278,Bargain hunters
+C00279,Bargain hunters
+C00280,Lapsing
+C00281,Occasional premium
+C00282,Lapsing
+C00283,Occasional premium
+C00284,Lapsing
+C00285,Occasional premium
+C00286,Occasional premium
+C00287,Occasional premium
+C00288,Lapsing
+C00289,Bargain hunters
+C00290,Loyal high-value
+C00291,Lapsing
+C00292,Bargain hunters
+C00293,Bargain hunters
+C00294,Loyal high-value
+C00295,Bargain hunters
+C00296,Loyal high-value
+C00297,Occasional premium
+C00298,Bargain hunters
+C00299,Occasional premium
+C00300,Occasional premium
+C00301,Bargain hunters
+C00302,Bargain hunters
+C00303,Lapsing
+C00304,Loyal high-value
+C00305,Lapsing
+C00306,Occasional premium
+C00307,Loyal high-value
+C00308,Lapsing
+C00309,Lapsing
+C00310,Bargain hunters
+C00311,Loyal high-value
+C00312,Occasional premium
+C00313,Loyal high-value
+C00314,Lapsing
+C00315,Loyal high-value
+C00316,Bargain hunters
+C00317,Loyal high-value
+C00318,Loyal high-value
+C00319,Occasional premium
+C00320,Loyal high-value
+C00321,Lapsing
+C00322,Lapsing
+C00323,Bargain hunters
+C00324,Lapsing
+C00325,Occasional premium
+C00326,Occasional premium
+C00327,Lapsing
+C00328,Occasional premium
+C00329,Lapsing
+C00330,Loyal high-value
+C00331,Bargain hunters
+C00332,Lapsing
+C00333,Lapsing
+C00334,Lapsing
+C00335,Loyal high-value
+C00336,Occasional premium
+C00337,Occasional premium
+C00338,Occasional premium
+C00339,Lapsing
+C00340,Lapsing
+C00341,Lapsing
+C00342,Bargain hunters
+C00343,Occasional premium
+C00344,Lapsing
+C00345,Lapsing
+C00346,Loyal high-value
+C00347,Bargain hunters
+C00348,Lapsing
+C00349,Occasional premium
+C00350,Loyal high-value
+C00351,Occasional premium
+C00352,Occasional premium
+C00353,Bargain hunters
+C00354,Occasional premium
+C00355,Loyal high-value
+C00356,Loyal high-value
+C00357,Lapsing
+C00358,Bargain hunters
+C00359,Lapsing
+C00360,Lapsing
+C00361,Lapsing
+C00362,Occasional premium
+C00363,Occasional premium
+C00364,Bargain hunters
+C00365,Occasional premium
+C00366,Lapsing
+C00367,Bargain hunters
+C00368,Bargain hunters
+C00369,Lapsing
+C00370,Lapsing
+C00371,Lapsing
+C00372,Occasional premium
+C00373,Loyal high-value
+C00374,Lapsing
+C00375,Bargain hunters
+C00376,Lapsing
+C00377,Bargain hunters
+C00378,Occasional premium
+C00379,Occasional premium
+C00380,Loyal high-value
+C00381,Occasional premium
+C00382,Lapsing
+C00383,Bargain hunters
+C00384,Lapsing
+C00385,Lapsing
+C00386,Lapsing
+C00387,Bargain hunters
+C00388,Bargain hunters
+C00389,Bargain hunters
+C00390,Occasional premium
+C00391,Bargain hunters
+C00392,Bargain hunters
+C00393,Lapsing
+C00394,Lapsing
+C00395,Bargain hunters
+C00396,Lapsing
+C00397,Bargain hunters
+C00398,Bargain hunters
+C00399,Lapsing
+C00400,Occasional premium
+C00401,Lapsing
+C00402,Bargain hunters
+C00403,Lapsing
+C00404,Bargain hunters
+C00405,Lapsing
+C00406,Lapsing
+C00407,Occasional premium
+C00408,Bargain hunters
+C00409,Bargain hunters
+C00410,Loyal high-value
+C00411,Loyal high-value
+C00412,Occasional premium
+C00413,Bargain hunters
+C00414,Bargain hunters
+C00415,Bargain hunters
+C00416,Bargain hunters
+C00417,Occasional premium
+C00418,Lapsing
+C00419,Bargain hunters
+C00420,Lapsing
+C00421,Lapsing
+C00422,Bargain hunters
+C00423,Loyal high-value
+C00424,Bargain hunters
+C00425,Lapsing
+C00426,Bargain hunters
+C00427,Occasional premium
+C00428,Lapsing
+C00429,Bargain hunters
+C00430,Lapsing
+C00431,Occasional premium
+C00432,Occasional premium
+C00433,Occasional premium
+C00434,Bargain hunters
+C00435,Occasional premium
+C00436,Lapsing
+C00437,Lapsing
+C00438,Occasional premium
+C00439,Loyal high-value
+C00440,Lapsing
+C00441,Lapsing
+C00442,Occasional premium
+C00443,Occasional premium
+C00444,Lapsing
+C00445,Occasional premium
+C00446,Lapsing
+C00447,Lapsing
+C00448,Loyal high-value
+C00449,Lapsing
+C00450,Loyal high-value
+C00451,Bargain hunters
+C00452,Occasional premium
+C00453,Lapsing
+C00454,Loyal high-value
+C00455,Loyal high-value
+C00456,Bargain hunters
+C00457,Occasional premium
+C00458,Bargain hunters
+C00459,Bargain hunters
+C00460,Bargain hunters
+C00461,Lapsing
+C00462,Lapsing
+C00463,Lapsing
+C00464,Bargain hunters
+C00465,Lapsing
+C00466,Bargain hunters
+C00467,Occasional premium
+C00468,Occasional premium
+C00469,Occasional premium
+C00470,Bargain hunters
+C00471,Occasional premium
+C00472,Bargain hunters
+C00473,Occasional premium
+C00474,Loyal high-value
+C00475,Occasional premium
+C00476,Lapsing
+C00477,Loyal high-value
+C00478,Occasional premium
+C00479,Lapsing
+C00480,Bargain hunters
+C00481,Occasional premium
+C00482,Lapsing
+C00483,Lapsing
+C00484,Occasional premium
+C00485,Occasional premium
+C00486,Occasional premium
+C00487,Lapsing
+C00488,Lapsing
+C00489,Bargain hunters
+C00490,Occasional premium
+C00491,Loyal high-value
+C00492,Lapsing
+C00493,Loyal high-value
+C00494,Lapsing
+C00495,Bargain hunters
+C00496,Loyal high-value
+C00497,Bargain hunters
+C00498,Lapsing
+C00499,Lapsing
+C00500,Bargain hunters
+C00501,Loyal high-value
+C00502,Occasional premium
+C00503,Loyal high-value
+C00504,Occasional premium
+C00505,Lapsing
+C00506,Lapsing
+C00507,Lapsing
+C00508,Lapsing
+C00509,Bargain hunters
+C00510,Bargain hunters
+C00511,Loyal high-value
+C00512,Lapsing
+C00513,Lapsing
+C00514,Bargain hunters
+C00515,Bargain hunters
+C00516,Lapsing
+C00517,Bargain hunters
+C00518,Lapsing
+C00519,Bargain hunters
+C00520,Lapsing
+C00521,Lapsing
+C00522,Lapsing
+C00523,Occasional premium
+C00524,Bargain hunters
+C00525,Lapsing
+C00526,Lapsing
+C00527,Lapsing
+C00528,Occasional premium
+C00529,Bargain hunters
+C00530,Occasional premium
+C00531,Lapsing
+C00532,Occasional premium
+C00533,Bargain hunters
+C00534,Lapsing
+C00535,Lapsing
+C00536,Loyal high-value
+C00537,Lapsing
+C00538,Occasional premium
+C00539,Lapsing
+C00540,Bargain hunters
+C00541,Occasional premium
+C00542,Bargain hunters
+C00543,Loyal high-value
+C00544,Lapsing
+C00545,Occasional premium
+C00546,Loyal high-value
+C00547,Loyal high-value
+C00548,Lapsing
+C00549,Bargain hunters
+C00550,Lapsing
+C00551,Occasional premium
+C00552,Lapsing
+C00553,Lapsing
+C00554,Bargain hunters
+C00555,Lapsing
+C00556,Bargain hunters
+C00557,Bargain hunters
+C00558,Bargain hunters
+C00559,Bargain hunters
+C00560,Bargain hunters
+C00561,Bargain hunters
+C00562,Loyal high-value
+C00563,Occasional premium
+C00564,Lapsing
+C00565,Bargain hunters
+C00566,Lapsing
+C00567,Lapsing
+C00568,Loyal high-value
+C00569,Occasional premium
+C00570,Lapsing
+C00571,Bargain hunters
+C00572,Lapsing
+C00573,Lapsing
+C00574,Lapsing
+C00575,Occasional premium
+C00576,Loyal high-value
+C00577,Occasional premium
+C00578,Bargain hunters
+C00579,Lapsing
+C00580,Lapsing
+C00581,Loyal high-value
+C00582,Bargain hunters
+C00583,Occasional premium
+C00584,Bargain hunters
+C00585,Bargain hunters
+C00586,Occasional premium
+C00587,Lapsing
+C00588,Lapsing
+C00589,Bargain hunters
+C00590,Lapsing
+C00591,Lapsing
+C00592,Bargain hunters
+C00593,Bargain hunters
+C00594,Lapsing
+C00595,Lapsing
+C00596,Bargain hunters
+C00597,Lapsing
+C00598,Bargain hunters
+C00599,Bargain hunters
+C00600,Loyal high-value
+C00601,Bargain hunters
+C00602,Occasional premium
+C00603,Loyal high-value
+C00604,Lapsing
+C00605,Loyal high-value
+C00606,Bargain hunters
+C00607,Lapsing
+C00608,Lapsing
+C00609,Lapsing
+C00610,Bargain hunters
+C00611,Lapsing
+C00612,Bargain hunters
+C00613,Lapsing
+C00614,Loyal high-value
+C00615,Loyal high-value
+C00616,Lapsing
+C00617,Lapsing
+C00618,Loyal high-value
+C00619,Bargain hunters
+C00620,Occasional premium
+C00621,Bargain hunters
+C00622,Bargain hunters
+C00623,Lapsing
+C00624,Lapsing
+C00625,Lapsing
+C00626,Lapsing
+C00627,Lapsing
+C00628,Occasional premium
+C00629,Occasional premium
+C00630,Bargain hunters
+C00631,Occasional premium
+C00632,Lapsing
+C00633,Lapsing
+C00634,Lapsing
+C00635,Loyal high-value
+C00636,Loyal high-value
+C00637,Bargain hunters
+C00638,Bargain hunters
+C00639,Occasional premium
+C00640,Bargain hunters
+C00641,Lapsing
+C00642,Occasional premium
+C00643,Loyal high-value
+C00644,Occasional premium
+C00645,Occasional premium
+C00646,Bargain hunters
+C00647,Bargain hunters
+C00648,Lapsing
+C00649,Lapsing
+C00650,Lapsing
+C00651,Occasional premium
+C00652,Lapsing
+C00653,Lapsing
+C00654,Loyal high-value
+C00655,Bargain hunters
+C00656,Lapsing
+C00657,Occasional premium
+C00658,Bargain hunters
+C00659,Occasional premium
+C00660,Occasional premium
+C00661,Bargain hunters
+C00662,Bargain hunters
+C00663,Loyal high-value
+C00664,Bargain hunters
+C00665,Loyal high-value
+C00666,Bargain hunters
+C00667,Bargain hunters
+C00668,Lapsing
+C00669,Bargain hunters
+C00670,Lapsing
+C00671,Lapsing
+C00672,Bargain hunters
+C00673,Lapsing
+C00674,Lapsing
+C00675,Occasional premium
+C00676,Bargain hunters
+C00677,Bargain hunters
+C00678,Lapsing
+C00679,Occasional premium
+C00680,Lapsing
+C00681,Bargain hunters
+C00682,Occasional premium
+C00683,Lapsing
+C00684,Occasional premium
+C00685,Bargain hunters
+C00686,Occasional premium
+C00687,Lapsing
+C00688,Lapsing
+C00689,Lapsing
+C00690,Occasional premium
+C00691,Lapsing
+C00692,Occasional premium
+C00693,Bargain hunters
+C00694,Occasional premium
+C00695,Loyal high-value
+C00696,Lapsing
+C00697,Occasional premium
+C00698,Occasional premium
+C00699,Lapsing
+C00700,Loyal high-value
+C00701,Occasional premium
+C00702,Loyal high-value
+C00703,Lapsing
+C00704,Occasional premium
+C00705,Loyal high-value
+C00706,Loyal high-value
+C00707,Bargain hunters
+C00708,Occasional premium
+C00709,Loyal high-value
+C00710,Bargain hunters
+C00711,Bargain hunters
+C00712,Occasional premium
+C00713,Lapsing
+C00714,Occasional premium
+C00715,Lapsing
+C00716,Lapsing
+C00717,Lapsing
+C00718,Bargain hunters
+C00719,Lapsing
+C00720,Occasional premium
+C00721,Lapsing
+C00722,Occasional premium
+C00723,Bargain hunters
+C00724,Bargain hunters
+C00725,Lapsing
+C00726,Bargain hunters
+C00727,Bargain hunters
+C00728,Loyal high-value
+C00729,Bargain hunters
+C00730,Loyal high-value
+C00731,Lapsing
+C00732,Lapsing
+C00733,Loyal high-value
+C00734,Loyal high-value
+C00735,Lapsing
+C00736,Loyal high-value
+C00737,Occasional premium
+C00738,Occasional premium
+C00739,Occasional premium
+C00740,Occasional premium
+C00741,Loyal high-value
+C00742,Bargain hunters
+C00743,Bargain hunters
+C00744,Lapsing
+C00745,Bargain hunters
+C00746,Loyal high-value
+C00747,Bargain hunters
+C00748,Occasional premium
+C00749,Bargain hunters
+C00750,Bargain hunters
+C00751,Occasional premium
+C00752,Lapsing
+C00753,Bargain hunters
+C00754,Lapsing
+C00755,Occasional premium
+C00756,Bargain hunters
+C00757,Occasional premium
+C00758,Lapsing
+C00759,Loyal high-value
+C00760,Loyal high-value
+C00761,Occasional premium
+C00762,Lapsing
+C00763,Lapsing
+C00764,Occasional premium
+C00765,Occasional premium
+C00766,Lapsing
+C00767,Lapsing
+C00768,Bargain hunters
+C00769,Lapsing
+C00770,Bargain hunters
+C00771,Bargain hunters
+C00772,Loyal high-value
+C00773,Loyal high-value
+C00774,Bargain hunters
+C00775,Lapsing
+C00776,Bargain hunters
+C00777,Bargain hunters
+C00778,Occasional premium
+C00779,Loyal high-value
+C00780,Bargain hunters
+C00781,Occasional premium
+C00782,Lapsing
+C00783,Occasional premium
+C00784,Bargain hunters
+C00785,Lapsing
+C00786,Occasional premium
+C00787,Bargain hunters
+C00788,Bargain hunters
+C00789,Bargain hunters
+C00790,Lapsing
+C00791,Bargain hunters
+C00792,Bargain hunters
+C00793,Bargain hunters
+C00794,Lapsing
+C00795,Bargain hunters
+C00796,Occasional premium
+C00797,Loyal high-value
+C00798,Lapsing
+C00799,Bargain hunters
+C00800,Occasional premium
+C00801,Occasional premium
+C00802,Loyal high-value
+C00803,Lapsing
+C00804,Lapsing
+C00805,Bargain hunters
+C00806,Loyal high-value
+C00807,Loyal high-value
+C00808,Bargain hunters
+C00809,Bargain hunters
+C00810,Occasional premium
+C00811,Bargain hunters
+C00812,Occasional premium
+C00813,Occasional premium
+C00814,Lapsing
+C00815,Occasional premium
+C00816,Loyal high-value
+C00817,Bargain hunters
+C00818,Bargain hunters
+C00819,Lapsing
+C00820,Bargain hunters
+C00821,Loyal high-value
+C00822,Lapsing
+C00823,Occasional premium
+C00824,Bargain hunters
+C00825,Occasional premium
+C00826,Lapsing
+C00827,Lapsing
+C00828,Bargain hunters
+C00829,Lapsing
+C00830,Occasional premium
+C00831,Bargain hunters
+C00832,Occasional premium
+C00833,Loyal high-value
+C00834,Bargain hunters
+C00835,Bargain hunters
+C00836,Lapsing
+C00837,Loyal high-value
+C00838,Occasional premium
+C00839,Lapsing
+C00840,Loyal high-value
+C00841,Lapsing
+C00842,Lapsing
+C00843,Bargain hunters
+C00844,Occasional premium
+C00845,Bargain hunters
+C00846,Occasional premium
+C00847,Lapsing
+C00848,Lapsing
+C00849,Bargain hunters
+C00850,Lapsing
+C00851,Lapsing
+C00852,Bargain hunters
+C00853,Bargain hunters
+C00854,Occasional premium
+C00855,Lapsing
+C00856,Lapsing
+C00857,Bargain hunters
+C00858,Occasional premium
+C00859,Occasional premium
+C00860,Lapsing
+C00861,Bargain hunters
+C00862,Lapsing
+C00863,Loyal high-value
+C00864,Lapsing
+C00865,Loyal high-value
+C00866,Loyal high-value
+C00867,Bargain hunters
+C00868,Occasional premium
+C00869,Occasional premium
+C00870,Bargain hunters
+C00871,Bargain hunters
+C00872,Lapsing
+C00873,Bargain hunters
+C00874,Bargain hunters
+C00875,Loyal high-value
+C00876,Loyal high-value
+C00877,Loyal high-value
+C00878,Lapsing
+C00879,Occasional premium
+C00880,Bargain hunters
+C00881,Lapsing
+C00882,Bargain hunters
+C00883,Loyal high-value
+C00884,Occasional premium
+C00885,Loyal high-value
+C00886,Loyal high-value
+C00887,Bargain hunters
+C00888,Lapsing
+C00889,Loyal high-value
+C00890,Lapsing
+C00891,Bargain hunters
+C00892,Loyal high-value
+C00893,Lapsing
+C00894,Loyal high-value
+C00895,Bargain hunters
+C00896,Bargain hunters
+C00897,Lapsing
+C00898,Loyal high-value
+C00899,Bargain hunters
+C00900,Loyal high-value
+C00901,Occasional premium
+C00902,Lapsing
+C00903,Lapsing
+C00904,Lapsing
+C00905,Bargain hunters
+C00906,Lapsing
+C00907,Lapsing
+C00908,Occasional premium
+C00909,Lapsing
+C00910,Lapsing
+C00911,Bargain hunters
+C00912,Bargain hunters
+C00913,Occasional premium
+C00914,Lapsing
+C00915,Bargain hunters
+C00916,Lapsing
+C00917,Loyal high-value
+C00918,Bargain hunters
+C00919,Lapsing
+C00920,Bargain hunters
+C00921,Occasional premium
+C00922,Bargain hunters
+C00923,Lapsing
+C00924,Lapsing
+C00925,Occasional premium
+C00926,Lapsing
+C00927,Lapsing
+C00928,Occasional premium
+C00929,Lapsing
+C00930,Lapsing
+C00931,Loyal high-value
+C00932,Lapsing
+C00933,Lapsing
+C00934,Lapsing
+C00935,Loyal high-value
+C00936,Bargain hunters
+C00937,Bargain hunters
+C00938,Bulk buyer
+C00939,Lapsing
+C00940,Occasional premium
+C00941,Bargain hunters
+C00942,Occasional premium
+C00943,Lapsing
+C00944,Bargain hunters
+C00945,Occasional premium
+C00946,Bargain hunters
+C00947,Loyal high-value
+C00948,Lapsing
+C00949,Lapsing
+C00950,Bargain hunters
+C00951,Loyal high-value
+C00952,Loyal high-value
+C00953,Bargain hunters
+C00954,Bargain hunters
+C00955,Occasional premium
+C00956,Occasional premium
+C00957,Lapsing
+C00958,Loyal high-value
+C00959,Occasional premium
+C00960,Bargain hunters
+C00961,Loyal high-value
+C00962,Bargain hunters
+C00963,Occasional premium
+C00964,Lapsing
+C00965,Loyal high-value
+C00966,Lapsing
+C00967,Loyal high-value
+C00968,Loyal high-value
+C00969,Lapsing
+C00970,Bargain hunters
+C00971,Lapsing
+C00972,Lapsing
+C00973,Bargain hunters
+C00974,Lapsing
+C00975,Bargain hunters
+C00976,Bargain hunters
+C00977,Lapsing
+C00978,Occasional premium
+C00979,Loyal high-value
+C00980,Occasional premium
+C00981,Loyal high-value
+C00982,Occasional premium
+C00983,Bargain hunters
+C00984,Lapsing
+C00985,Lapsing
+C00986,Bargain hunters
+C00987,Lapsing
+C00988,Bargain hunters
+C00989,Bargain hunters
+C00990,Loyal high-value
+C00991,Bargain hunters
+C00992,Lapsing
+C00993,Lapsing
+C00994,Bargain hunters
+C00995,Bargain hunters
+C00996,Lapsing
+C00997,Occasional premium
+C00998,Loyal high-value
+C00999,Occasional premium
+C01000,Lapsing
+C01001,Bargain hunters
+C01002,Lapsing
+C01003,Loyal high-value
+C01004,Bargain hunters
+C01005,Lapsing
+C01006,Lapsing
+C01007,Occasional premium
+C01008,Occasional premium
+C01009,Loyal high-value
+C01010,Lapsing
+C01011,Occasional premium
+C01012,Bargain hunters
+C01013,Lapsing
+C01014,Occasional premium
+C01015,Lapsing
+C01016,Loyal high-value
+C01017,Occasional premium
+C01018,Loyal high-value
+C01019,Lapsing
+C01020,Occasional premium
+C01021,Loyal high-value
+C01022,Bargain hunters
+C01023,Occasional premium
+C01024,Bargain hunters
+C01025,Lapsing
+C01026,Loyal high-value
+C01027,Bargain hunters
+C01028,Lapsing
+C01029,Loyal high-value
+C01030,Loyal high-value
+C01031,Bargain hunters
+C01032,Lapsing
+C01033,Occasional premium
+C01034,Occasional premium
+C01035,Lapsing
+C01036,Lapsing
+C01037,Occasional premium
+C01038,Occasional premium
+C01039,Bargain hunters
+C01040,Bargain hunters
+C01041,Lapsing
+C01042,Bargain hunters
+C01043,Bargain hunters
+C01044,Lapsing
+C01045,Loyal high-value
+C01046,Occasional premium
+C01047,Bargain hunters
+C01048,Occasional premium
+C01049,Lapsing
+C01050,Bargain hunters
+C01051,Lapsing
+C01052,Loyal high-value
+C01053,Loyal high-value
+C01054,Occasional premium
+C01055,Lapsing
+C01056,Loyal high-value
+C01057,Lapsing
+C01058,Bargain hunters
+C01059,Occasional premium
+C01060,Bargain hunters
+C01061,Lapsing
+C01062,Loyal high-value
+C01063,Occasional premium
+C01064,Occasional premium
+C01065,Lapsing
+C01066,Occasional premium
+C01067,Loyal high-value
+C01068,Occasional premium
+C01069,Bargain hunters
+C01070,Bargain hunters
+C01071,Occasional premium
+C01072,Bargain hunters
+C01073,Lapsing
+C01074,Lapsing
+C01075,Occasional premium
+C01076,Bargain hunters
+C01077,Bargain hunters
+C01078,Bargain hunters
+C01079,Bargain hunters
+C01080,Loyal high-value
+C01081,Loyal high-value
+C01082,Bargain hunters
+C01083,Lapsing
+C01084,Bargain hunters
+C01085,Loyal high-value
+C01086,Bargain hunters
+C01087,Bargain hunters
+C01088,Bargain hunters
+C01089,Loyal high-value
+C01090,Lapsing
+C01091,Loyal high-value
+C01092,Bargain hunters
+C01093,Lapsing
+C01094,Bargain hunters
+C01095,Lapsing
+C01096,Lapsing
+C01097,Bargain hunters
+C01098,Loyal high-value
+C01099,Occasional premium
+C01100,Bargain hunters
+C01101,Bargain hunters
+C01102,Lapsing
+C01103,Lapsing
+C01104,Lapsing
+C01105,Lapsing
+C01106,Bargain hunters
+C01107,Lapsing
+C01108,Lapsing
+C01109,Bargain hunters
+C01110,Bargain hunters
+C01111,Lapsing
+C01112,Bargain hunters
+C01113,Lapsing
+C01114,Loyal high-value
+C01115,Occasional premium
+C01116,Lapsing
+C01117,Lapsing
+C01118,Bargain hunters
+C01119,Lapsing
+C01120,Bargain hunters
+C01121,Bargain hunters
+C01122,Occasional premium
+C01123,Lapsing
+C01124,Bargain hunters
+C01125,Bargain hunters
+C01126,Lapsing
+C01127,Bargain hunters
+C01128,Occasional premium
+C01129,Bargain hunters
+C01130,Loyal high-value
+C01131,Loyal high-value
+C01132,Occasional premium
+C01133,Lapsing
+C01134,Lapsing
+C01135,Occasional premium
+C01136,Loyal high-value
+C01137,Loyal high-value
+C01138,Occasional premium
+C01139,Bargain hunters
+C01140,Lapsing
+C01141,Bargain hunters
+C01142,Bargain hunters
+C01143,Lapsing
+C01144,Bargain hunters
+C01145,Lapsing
+C01146,Bargain hunters
+C01147,Occasional premium
+C01148,Bargain hunters
+C01149,Bargain hunters
+C01150,Loyal high-value
+C01151,Bargain hunters
+C01152,Occasional premium
+C01153,Lapsing
+C01154,Bargain hunters
+C01155,Lapsing
+C01156,Occasional premium
+C01157,Occasional premium
+C01158,Bargain hunters
+C01159,Occasional premium
+C01160,Bargain hunters
+C01161,Bargain hunters
+C01162,Bargain hunters
+C01163,Occasional premium
+C01164,Loyal high-value
+C01165,Loyal high-value
+C01166,Lapsing
+C01167,Bargain hunters
+C01168,Loyal high-value
+C01169,Bargain hunters
+C01170,Bargain hunters
+C01171,Occasional premium
+C01172,Bargain hunters
+C01173,Occasional premium
+C01174,Occasional premium
+C01175,Bargain hunters
+C01176,Lapsing
+C01177,Loyal high-value
+C01178,Occasional premium
+C01179,Loyal high-value
+C01180,Loyal high-value
+C01181,Occasional premium
+C01182,Bargain hunters
+C01183,Bargain hunters
+C01184,Bargain hunters
+C01185,Lapsing
+C01186,Bargain hunters
+C01187,Lapsing
+C01188,Loyal high-value
+C01189,Lapsing
+C01190,Occasional premium
+C01191,Bargain hunters
+C01192,Loyal high-value
+C01193,Lapsing
+C01194,Occasional premium
+C01195,Occasional premium
+C01196,Loyal high-value
+C01197,Lapsing
+C01198,Occasional premium
+C01199,Lapsing
+C01200,Occasional premium
+C01201,Bargain hunters
+C01202,Occasional premium
+C01203,Lapsing
+C01204,Bargain hunters
+C01205,Loyal high-value
+C01206,Bargain hunters
+C01207,Bargain hunters
+C01208,Lapsing
+C01209,Occasional premium
+C01210,Occasional premium
+C01211,Loyal high-value
+C01212,Bargain hunters
+C01213,Lapsing
+C01214,Occasional premium
+C01215,Lapsing
+C01216,Lapsing
+C01217,Lapsing
+C01218,Bargain hunters
+C01219,Bargain hunters
+C01220,Lapsing
+C01221,Loyal high-value
+C01222,Occasional premium
+C01223,Loyal high-value
+C01224,Bargain hunters
+C01225,Occasional premium
+C01226,Lapsing
+C01227,Lapsing
+C01228,Loyal high-value
+C01229,Lapsing
+C01230,Bargain hunters
+C01231,Loyal high-value
+C01232,Bargain hunters
+C01233,Bargain hunters
+C01234,Occasional premium
+C01235,Loyal high-value
+C01236,Lapsing
+C01237,Occasional premium
+C01238,Bargain hunters
+C01239,Bargain hunters
+C01240,Bargain hunters
+C01241,Occasional premium
+C01242,Bargain hunters
+C01243,Lapsing
+C01244,Lapsing
+C01245,Bargain hunters
+C01246,Loyal high-value
+C01247,Loyal high-value
+C01248,Lapsing
+C01249,Lapsing
+C01250,Lapsing
+C01251,Bargain hunters
+C01252,Bargain hunters
+C01253,Occasional premium
+C01254,Lapsing
+C01255,Bargain hunters
+C01256,Loyal high-value
+C01257,Lapsing
+C01258,Loyal high-value
+C01259,Loyal high-value
+C01260,Bargain hunters
+C01261,Occasional premium
+C01262,Bargain hunters
+C01263,Bargain hunters
+C01264,Bargain hunters
+C01265,Occasional premium
+C01266,Loyal high-value
+C01267,Bargain hunters
+C01268,Lapsing
+C01269,Loyal high-value
+C01270,Bargain hunters
+C01271,Lapsing
+C01272,Bargain hunters
+C01273,Occasional premium
+C01274,Bargain hunters
+C01275,Loyal high-value
+C01276,Occasional premium
+C01277,Occasional premium
+C01278,Bargain hunters
+C01279,Loyal high-value
+C01280,Loyal high-value
+C01281,Lapsing
+C01282,Loyal high-value
+C01283,Loyal high-value
+C01284,Bargain hunters
+C01285,Loyal high-value
+C01286,Lapsing
+C01287,Lapsing
+C01288,Loyal high-value
+C01289,Loyal high-value
+C01290,Occasional premium
+C01291,Loyal high-value
+C01292,Bargain hunters
+C01293,Bargain hunters
+C01294,Lapsing
+C01295,Bargain hunters
+C01296,Lapsing
+C01297,Occasional premium
+C01298,Occasional premium
+C01299,Bargain hunters
+C01300,Bargain hunters
+C01301,Lapsing
+C01302,Bargain hunters
+C01303,Occasional premium
+C01304,Occasional premium
+C01305,Bargain hunters
+C01306,Bargain hunters
+C01307,Lapsing
+C01308,Occasional premium
+C01309,Lapsing
+C01310,Occasional premium
+C01311,Bargain hunters
+C01312,Lapsing
+C01313,Bargain hunters
+C01314,Lapsing
+C01315,Loyal high-value
+C01316,Occasional premium
+C01317,Loyal high-value
+C01318,Bargain hunters
+C01319,Occasional premium
+C01320,Occasional premium
+C01321,Bargain hunters
+C01322,Occasional premium
+C01323,Loyal high-value
+C01324,Loyal high-value
+C01325,Bargain hunters
+C01326,Lapsing
+C01327,Occasional premium
+C01328,Lapsing
+C01329,Bargain hunters
+C01330,Lapsing
+C01331,Bargain hunters
+C01332,Bargain hunters
+C01333,Lapsing
+C01334,Lapsing
+C01335,Bargain hunters
+C01336,Lapsing
+C01337,Bargain hunters
+C01338,Lapsing
+C01339,Lapsing
+C01340,Occasional premium
+C01341,Bargain hunters
+C01342,Lapsing
+C01343,Bargain hunters
+C01344,Loyal high-value
+C01345,Loyal high-value
+C01346,Bargain hunters
+C01347,Loyal high-value
+C01348,Lapsing
+C01349,Bargain hunters
+C01350,Lapsing
+C01351,Bargain hunters
+C01352,Loyal high-value
+C01353,Loyal high-value
+C01354,Lapsing
+C01355,Lapsing
+C01356,Lapsing
+C01357,Lapsing
+C01358,Loyal high-value
+C01359,Loyal high-value
+C01360,Bargain hunters
+C01361,Lapsing
+C01362,Lapsing
+C01363,Bargain hunters
+C01364,Bargain hunters
+C01365,Occasional premium
+C01366,Lapsing
+C01367,Lapsing
+C01368,Bargain hunters
+C01369,Occasional premium
+C01370,Bargain hunters
+C01371,Occasional premium
+C01372,Loyal high-value
+C01373,Bargain hunters
+C01374,Bargain hunters
+C01375,Occasional premium
+C01376,Bargain hunters
+C01377,Bargain hunters
+C01378,Bargain hunters
+C01379,Bargain hunters
+C01380,Bargain hunters
+C01381,Lapsing
+C01382,Lapsing
+C01383,Bargain hunters
+C01384,Bargain hunters
+C01385,Occasional premium
+C01386,Loyal high-value
+C01387,Loyal high-value
+C01388,Bargain hunters
+C01389,Loyal high-value
+C01390,Bulk buyer
+C01391,Lapsing
+C01392,Bargain hunters
+C01393,Occasional premium
+C01394,Bargain hunters
+C01395,Lapsing
+C01396,Bargain hunters
+C01397,Occasional premium
+C01398,Occasional premium
+C01399,Lapsing
+C01400,Lapsing
+C01401,Loyal high-value
+C01402,Loyal high-value
+C01403,Lapsing
+C01404,Bargain hunters
+C01405,Bargain hunters
+C01406,Bargain hunters
+C01407,Lapsing
+C01408,Occasional premium
+C01409,Loyal high-value
+C01410,Bargain hunters
+C01411,Loyal high-value
+C01412,Lapsing
+C01413,Bargain hunters
+C01414,Bargain hunters
+C01415,Occasional premium
+C01416,Lapsing
+C01417,Lapsing
+C01418,Lapsing
+C01419,Lapsing
+C01420,Occasional premium
+C01421,Bargain hunters
+C01422,Occasional premium
+C01423,Occasional premium
+C01424,Lapsing
+C01425,Lapsing
+C01426,Bargain hunters
+C01427,Bargain hunters
+C01428,Lapsing
+C01429,Loyal high-value
+C01430,Occasional premium
+C01431,Bargain hunters
+C01432,Lapsing
+C01433,Bargain hunters
+C01434,Bargain hunters
+C01435,Loyal high-value
+C01436,Bargain hunters
+C01437,Lapsing
+C01438,Lapsing
+C01439,Bargain hunters
+C01440,Bargain hunters
+C01441,Occasional premium
+C01442,Lapsing
+C01443,Lapsing
+C01444,Bargain hunters
+C01445,Bargain hunters
+C01446,Loyal high-value
+C01447,Bargain hunters
+C01448,Lapsing
+C01449,Bargain hunters
+C01450,Bargain hunters
+C01451,Bargain hunters
+C01452,Occasional premium
+C01453,Lapsing
+C01454,Occasional premium
+C01455,Lapsing
+C01456,Bargain hunters
+C01457,Lapsing
+C01458,Loyal high-value
+C01459,Lapsing
+C01460,Occasional premium
+C01461,Bargain hunters
+C01462,Lapsing
+C01463,Loyal high-value
+C01464,Bargain hunters
+C01465,Occasional premium
+C01466,Lapsing
+C01467,Loyal high-value
+C01468,Bargain hunters
+C01469,Lapsing
+C01470,Occasional premium
+C01471,Lapsing
+C01472,Bargain hunters
+C01473,Lapsing
+C01474,Lapsing
+C01475,Bargain hunters
+C01476,Lapsing
+C01477,Lapsing
+C01478,Occasional premium
+C01479,Bargain hunters
+C01480,Bargain hunters
+C01481,Bargain hunters
+C01482,Bargain hunters
+C01483,Lapsing
+C01484,Loyal high-value
+C01485,Occasional premium
+C01486,Bargain hunters
+C01487,Occasional premium
+C01488,Loyal high-value
+C01489,Lapsing
+C01490,Occasional premium
+C01491,Lapsing
+C01492,Bargain hunters
+C01493,Loyal high-value
+C01494,Bargain hunters
+C01495,Occasional premium
+C01496,Bargain hunters
+C01497,Bargain hunters
+C01498,Lapsing
+C01499,Loyal high-value
+C01500,Loyal high-value
+C01501,Lapsing
+C01502,Lapsing
+C01503,Occasional premium
+C01504,Loyal high-value
+C01505,Bargain hunters
+C01506,Lapsing
+C01507,Lapsing
+C01508,Bargain hunters
+C01509,Bargain hunters
+C01510,Loyal high-value
+C01511,Bargain hunters
+C01512,Occasional premium
+C01513,Lapsing
+C01514,Bargain hunters
+C01515,Lapsing
+C01516,Bargain hunters
+C01517,Occasional premium
+C01518,Lapsing
+C01519,Lapsing
+C01520,Bargain hunters
+C01521,Bargain hunters
+C01522,Lapsing
+C01523,Occasional premium
+C01524,Lapsing
+C01525,Lapsing
+C01526,Bargain hunters
+C01527,Lapsing
+C01528,Loyal high-value
+C01529,Occasional premium
+C01530,Bargain hunters
+C01531,Bargain hunters
+C01532,Lapsing
+C01533,Bargain hunters
+C01534,Bargain hunters
+C01535,Bargain hunters
+C01536,Lapsing
+C01537,Lapsing
+C01538,Occasional premium
+C01539,Occasional premium
+C01540,Occasional premium
+C01541,Lapsing
+C01542,Occasional premium
+C01543,Loyal high-value
+C01544,Loyal high-value
+C01545,Occasional premium
+C01546,Lapsing
+C01547,Occasional premium
+C01548,Bargain hunters
+C01549,Bargain hunters
+C01550,Loyal high-value
+C01551,Lapsing
+C01552,Occasional premium
+C01553,Loyal high-value
+C01554,Lapsing
+C01555,Occasional premium
+C01556,Lapsing
+C01557,Loyal high-value
+C01558,Bargain hunters
+C01559,Loyal high-value
+C01560,Lapsing
+C01561,Loyal high-value
+C01562,Occasional premium
+C01563,Bargain hunters
+C01564,Loyal high-value
+C01565,Occasional premium
+C01566,Bargain hunters
+C01567,Bargain hunters
+C01568,Lapsing
+C01569,Bargain hunters
+C01570,Occasional premium
+C01571,Lapsing
+C01572,Lapsing
+C01573,Loyal high-value
+C01574,Bargain hunters
+C01575,Bargain hunters
+C01576,Lapsing
+C01577,Occasional premium
+C01578,Bargain hunters
+C01579,Loyal high-value
+C01580,Bargain hunters
+C01581,Loyal high-value
+C01582,Loyal high-value
+C01583,Bargain hunters
+C01584,Bargain hunters
+C01585,Lapsing
+C01586,Occasional premium
+C01587,Lapsing
+C01588,Bargain hunters
+C01589,Lapsing
+C01590,Bargain hunters
+C01591,Loyal high-value
+C01592,Occasional premium
+C01593,Bargain hunters
+C01594,Lapsing
+C01595,Loyal high-value
+C01596,Occasional premium
+C01597,Lapsing
+C01598,Lapsing
+C01599,Loyal high-value
+C01600,Lapsing
+C01601,Occasional premium
+C01602,Loyal high-value
+C01603,Occasional premium
+C01604,Loyal high-value
+C01605,Lapsing
+C01606,Bargain hunters
+C01607,Lapsing
+C01608,Occasional premium
+C01609,Bargain hunters
+C01610,Loyal high-value
+C01611,Lapsing
+C01612,Occasional premium
+C01613,Occasional premium
+C01614,Loyal high-value
+C01615,Loyal high-value
+C01616,Bargain hunters
+C01617,Loyal high-value
+C01618,Bargain hunters
+C01619,Occasional premium
+C01620,Bargain hunters
+C01621,Occasional premium
+C01622,Loyal high-value
+C01623,Loyal high-value
+C01624,Occasional premium
+C01625,Loyal high-value
+C01626,Loyal high-value
+C01627,Bargain hunters
+C01628,Bargain hunters
+C01629,Occasional premium
+C01630,Loyal high-value
+C01631,Loyal high-value
+C01632,Bargain hunters
+C01633,Loyal high-value
+C01634,Lapsing
+C01635,Lapsing
+C01636,Bargain hunters
+C01637,Bargain hunters
+C01638,Loyal high-value
+C01639,Loyal high-value
+C01640,Lapsing
+C01641,Lapsing
+C01642,Loyal high-value
+C01643,Bargain hunters
+C01644,Bargain hunters
+C01645,Lapsing
+C01646,Loyal high-value
+C01647,Occasional premium
+C01648,Bargain hunters
+C01649,Lapsing
+C01650,Loyal high-value
+C01651,Loyal high-value
+C01652,Lapsing
+C01653,Bargain hunters
+C01654,Lapsing
+C01655,Loyal high-value
+C01656,Lapsing
+C01657,Bargain hunters
+C01658,Lapsing
+C01659,Occasional premium
+C01660,Loyal high-value
+C01661,Lapsing
+C01662,Loyal high-value
+C01663,Lapsing
+C01664,Lapsing
+C01665,Occasional premium
+C01666,Bargain hunters
+C01667,Lapsing
+C01668,Loyal high-value
+C01669,Occasional premium
+C01670,Bargain hunters
+C01671,Lapsing
+C01672,Loyal high-value
+C01673,Occasional premium
+C01674,Lapsing
+C01675,Occasional premium
+C01676,Occasional premium
+C01677,Lapsing
+C01678,Lapsing
+C01679,Occasional premium
+C01680,Loyal high-value
+C01681,Loyal high-value
+C01682,Bargain hunters
+C01683,Occasional premium
+C01684,Lapsing
+C01685,Loyal high-value
+C01686,Bargain hunters
+C01687,Bargain hunters
+C01688,Occasional premium
+C01689,Bargain hunters
+C01690,Lapsing
+C01691,Lapsing
+C01692,Loyal high-value
+C01693,Loyal high-value
+C01694,Occasional premium
+C01695,Bargain hunters
+C01696,Lapsing
+C01697,Occasional premium
+C01698,Bargain hunters
+C01699,Bargain hunters
+C01700,Lapsing
+C01701,Lapsing
+C01702,Lapsing
+C01703,Bargain hunters
+C01704,Lapsing
+C01705,Lapsing
+C01706,Occasional premium
+C01707,Loyal high-value
+C01708,Loyal high-value
+C01709,Bargain hunters
+C01710,Loyal high-value
+C01711,Lapsing
+C01712,Occasional premium
+C01713,Bargain hunters
+C01714,Lapsing
+C01715,Occasional premium
+C01716,Occasional premium
+C01717,Bargain hunters
+C01718,Occasional premium
+C01719,Lapsing
+C01720,Loyal high-value
+C01721,Occasional premium
+C01722,Occasional premium
+C01723,Lapsing
+C01724,Lapsing
+C01725,Occasional premium
+C01726,Lapsing
+C01727,Lapsing
+C01728,Bargain hunters
+C01729,Loyal high-value
+C01730,Loyal high-value
+C01731,Lapsing
+C01732,Occasional premium
+C01733,Lapsing
+C01734,Bargain hunters
+C01735,Loyal high-value
+C01736,Loyal high-value
+C01737,Occasional premium
+C01738,Lapsing
+C01739,Bargain hunters
+C01740,Loyal high-value
+C01741,Bargain hunters
+C01742,Bargain hunters
+C01743,Loyal high-value
+C01744,Occasional premium
+C01745,Lapsing
+C01746,Loyal high-value
+C01747,Occasional premium
+C01748,Bargain hunters
+C01749,Lapsing
+C01750,Occasional premium
+C01751,Occasional premium
+C01752,Loyal high-value
+C01753,Occasional premium
+C01754,Lapsing
+C01755,Loyal high-value
+C01756,Loyal high-value
+C01757,Bargain hunters
+C01758,Loyal high-value
+C01759,Bargain hunters
+C01760,Bargain hunters
+C01761,Bargain hunters
+C01762,Occasional premium
+C01763,Lapsing
+C01764,Bulk buyer
+C01765,Occasional premium
+C01766,Lapsing
+C01767,Bargain hunters
+C01768,Bargain hunters
+C01769,Loyal high-value
+C01770,Lapsing
+C01771,Lapsing
+C01772,Bargain hunters
+C01773,Bargain hunters
+C01774,Bargain hunters
+C01775,Bargain hunters
+C01776,Lapsing
+C01777,Occasional premium
+C01778,Bargain hunters
+C01779,Bargain hunters
+C01780,Bulk buyer
+C01781,Occasional premium
+C01782,Occasional premium
+C01783,Bargain hunters
+C01784,Lapsing
+C01785,Bargain hunters
+C01786,Lapsing
+C01787,Lapsing
+C01788,Lapsing
+C01789,Bargain hunters
+C01790,Occasional premium
+C01791,Occasional premium
+C01792,Occasional premium
+C01793,Occasional premium
+C01794,Loyal high-value
+C01795,Occasional premium
+C01796,Lapsing
+C01797,Lapsing
+C01798,Loyal high-value
+C01799,Loyal high-value
+C01800,Lapsing
+C01801,Bargain hunters
+C01802,Lapsing
+C01803,Lapsing
+C01804,Bargain hunters
+C01805,Lapsing
+C01806,Bargain hunters
+C01807,Lapsing
+C01808,Occasional premium
+C01809,Bargain hunters
+C01810,Occasional premium
+C01811,Bargain hunters
+C01812,Bargain hunters
+C01813,Lapsing
+C01814,Lapsing
+C01815,Occasional premium
+C01816,Occasional premium
+C01817,Occasional premium
+C01818,Occasional premium
+C01819,Bargain hunters
+C01820,Occasional premium
+C01821,Occasional premium
+C01822,Bargain hunters
+C01823,Occasional premium
+C01824,Bargain hunters
+C01825,Occasional premium
+C01826,Loyal high-value
+C01827,Bargain hunters
+C01828,Occasional premium
+C01829,Occasional premium
+C01830,Lapsing
+C01831,Occasional premium
+C01832,Occasional premium
+C01833,Loyal high-value
+C01834,Occasional premium
+C01835,Lapsing
+C01836,Lapsing
+C01837,Lapsing
+C01838,Bargain hunters
+C01839,Lapsing
+C01840,Loyal high-value
+C01841,Lapsing
+C01842,Lapsing
+C01843,Occasional premium
+C01844,Loyal high-value
+C01845,Bargain hunters
+C01846,Lapsing
+C01847,Loyal high-value
+C01848,Lapsing
+C01849,Loyal high-value
+C01850,Loyal high-value
+C01851,Loyal high-value
+C01852,Lapsing
+C01853,Loyal high-value
+C01854,Lapsing
+C01855,Loyal high-value
+C01856,Loyal high-value
+C01857,Lapsing
+C01858,Lapsing
+C01859,Bargain hunters
+C01860,Bargain hunters
+C01861,Loyal high-value
+C01862,Bargain hunters
+C01863,Bargain hunters
+C01864,Loyal high-value
+C01865,Lapsing
+C01866,Bargain hunters
+C01867,Occasional premium
+C01868,Lapsing
+C01869,Loyal high-value
+C01870,Lapsing
+C01871,Lapsing
+C01872,Loyal high-value
+C01873,Occasional premium
+C01874,Bargain hunters
+C01875,Occasional premium
+C01876,Lapsing
+C01877,Bargain hunters
+C01878,Lapsing
+C01879,Loyal high-value
+C01880,Occasional premium
+C01881,Lapsing
+C01882,Bargain hunters
+C01883,Occasional premium
+C01884,Loyal high-value
+C01885,Loyal high-value
+C01886,Loyal high-value
+C01887,Occasional premium
+C01888,Occasional premium
+C01889,Bargain hunters
+C01890,Loyal high-value
+C01891,Lapsing
+C01892,Lapsing
+C01893,Lapsing
+C01894,Lapsing
+C01895,Loyal high-value
+C01896,Lapsing
+C01897,Bargain hunters
+C01898,Bargain hunters
+C01899,Lapsing
+C01900,Bargain hunters
+C01901,Lapsing
+C01902,Lapsing
+C01903,Occasional premium
+C01904,Bargain hunters
+C01905,Loyal high-value
+C01906,Bargain hunters
+C01907,Lapsing
+C01908,Occasional premium
+C01909,Occasional premium
+C01910,Occasional premium
+C01911,Bargain hunters
+C01912,Bargain hunters
+C01913,Lapsing
+C01914,Lapsing
+C01915,Bargain hunters
+C01916,Lapsing
+C01917,Occasional premium
+C01918,Occasional premium
+C01919,Bargain hunters
+C01920,Bargain hunters
+C01921,Lapsing
+C01922,Lapsing
+C01923,Lapsing
+C01924,Lapsing
+C01925,Lapsing
+C01926,Lapsing
+C01927,Lapsing
+C01928,Lapsing
+C01929,Lapsing
+C01930,Loyal high-value
+C01931,Occasional premium
+C01932,Bargain hunters
+C01933,Loyal high-value
+C01934,Loyal high-value
+C01935,Occasional premium
+C01936,Occasional premium
+C01937,Loyal high-value
+C01938,Bargain hunters
+C01939,Lapsing
+C01940,Lapsing
+C01941,Lapsing
+C01942,Occasional premium
+C01943,Lapsing
+C01944,Lapsing
+C01945,Occasional premium
+C01946,Lapsing
+C01947,Occasional premium
+C01948,Lapsing
+C01949,Loyal high-value
+C01950,Loyal high-value
+C01951,Occasional premium
+C01952,Occasional premium
+C01953,Bargain hunters
+C01954,Loyal high-value
+C01955,Lapsing
+C01956,Occasional premium
+C01957,Lapsing
+C01958,Lapsing
+C01959,Occasional premium
+C01960,Lapsing
+C01961,Bargain hunters
+C01962,Lapsing
+C01963,Lapsing
+C01964,Bargain hunters
+C01965,Lapsing
+C01966,Bargain hunters
+C01967,Bargain hunters
+C01968,Bargain hunters
+C01969,Bargain hunters
+C01970,Occasional premium
+C01971,Occasional premium
+C01972,Occasional premium
+C01973,Lapsing
+C01974,Bargain hunters
+C01975,Bargain hunters
+C01976,Bargain hunters
+C01977,Lapsing
+C01978,Lapsing
+C01979,Bargain hunters
+C01980,Bargain hunters
+C01981,Loyal high-value
+C01982,Lapsing
+C01983,Bargain hunters
+C01984,Occasional premium
+C01985,Bargain hunters
+C01986,Bargain hunters
+C01987,Loyal high-value
+C01988,Bargain hunters
+C01989,Lapsing
+C01990,Lapsing
+C01991,Bargain hunters
+C01992,Lapsing
+C01993,Bargain hunters
+C01994,Occasional premium
+C01995,Loyal high-value
+C01996,Loyal high-value
+C01997,Loyal high-value
+C01998,Lapsing
+C01999,Lapsing
+C02000,Bargain hunters
+C02001,Lapsing
+C02002,Occasional premium
+C02003,Loyal high-value
+C02004,Bargain hunters
+C02005,Occasional premium
+C02006,Bargain hunters
+C02007,Bargain hunters
+C02008,Loyal high-value
+C02009,Lapsing
+C02010,Lapsing
+C02011,Lapsing
+C02012,Bargain hunters
+C02013,Lapsing
+C02014,Lapsing
+C02015,Occasional premium
+C02016,Loyal high-value
+C02017,Lapsing
+C02018,Loyal high-value
+C02019,Occasional premium
+C02020,Loyal high-value
+C02021,Lapsing
+C02022,Lapsing
+C02023,Lapsing
+C02024,Loyal high-value
+C02025,Lapsing
+C02026,Loyal high-value
+C02027,Lapsing
+C02028,Bargain hunters
+C02029,Bargain hunters
+C02030,Bargain hunters
+C02031,Lapsing
+C02032,Occasional premium
+C02033,Occasional premium
+C02034,Loyal high-value
+C02035,Loyal high-value
+C02036,Bargain hunters
+C02037,Bargain hunters
+C02038,Bargain hunters
+C02039,Bargain hunters
+C02040,Lapsing
+C02041,Bargain hunters
+C02042,Lapsing
+C02043,Lapsing
+C02044,Bargain hunters
+C02045,Bargain hunters
+C02046,Bargain hunters
+C02047,Occasional premium
+C02048,Occasional premium
+C02049,Lapsing
+C02050,Bargain hunters
+C02051,Loyal high-value
+C02052,Lapsing
+C02053,Occasional premium
+C02054,Lapsing
+C02055,Bargain hunters
+C02056,Loyal high-value
+C02057,Lapsing
+C02058,Loyal high-value
+C02059,Loyal high-value
+C02060,Bargain hunters
+C02061,Lapsing
+C02062,Lapsing
+C02063,Bargain hunters
+C02064,Bargain hunters
+C02065,Bargain hunters
+C02066,Occasional premium
+C02067,Occasional premium
+C02068,Loyal high-value
+C02069,Lapsing
+C02070,Occasional premium
+C02071,Occasional premium
+C02072,Bargain hunters
+C02073,Occasional premium
+C02074,Occasional premium
+C02075,Loyal high-value
+C02076,Lapsing
+C02077,Loyal high-value
+C02078,Loyal high-value
+C02079,Lapsing
+C02080,Bargain hunters
+C02081,Bargain hunters
+C02082,Occasional premium
+C02083,Lapsing
+C02084,Loyal high-value
+C02085,Lapsing
+C02086,Lapsing
+C02087,Lapsing
+C02088,Loyal high-value
+C02089,Occasional premium
+C02090,Occasional premium
+C02091,Bargain hunters
+C02092,Lapsing
+C02093,Lapsing
+C02094,Bargain hunters
+C02095,Lapsing
+C02096,Bargain hunters
+C02097,Loyal high-value
+C02098,Bargain hunters
+C02099,Lapsing
+C02100,Bargain hunters
+C02101,Lapsing
+C02102,Bargain hunters
+C02103,Bargain hunters
+C02104,Loyal high-value
+C02105,Lapsing
+C02106,Occasional premium
+C02107,Lapsing
+C02108,Lapsing
+C02109,Occasional premium
+C02110,Bargain hunters
+C02111,Loyal high-value
+C02112,Occasional premium
+C02113,Bargain hunters
+C02114,Bargain hunters
+C02115,Lapsing
+C02116,Loyal high-value
+C02117,Loyal high-value
+C02118,Bargain hunters
+C02119,Occasional premium
+C02120,Bargain hunters
+C02121,Loyal high-value
+C02122,Lapsing
+C02123,Bargain hunters
+C02124,Bargain hunters
+C02125,Loyal high-value
+C02126,Occasional premium
+C02127,Loyal high-value
+C02128,Occasional premium
+C02129,Bargain hunters
+C02130,Lapsing
+C02131,Loyal high-value
+C02132,Bargain hunters
+C02133,Lapsing
+C02134,Occasional premium
+C02135,Lapsing
+C02136,Loyal high-value
+C02137,Occasional premium
+C02138,Loyal high-value
+C02139,Bargain hunters
+C02140,Lapsing
+C02141,Lapsing
+C02142,Lapsing
+C02143,Loyal high-value
+C02144,Occasional premium
+C02145,Loyal high-value
+C02146,Lapsing
+C02147,Bargain hunters
+C02148,Lapsing
+C02149,Loyal high-value
+C02150,Lapsing
+C02151,Lapsing
+C02152,Loyal high-value
+C02153,Lapsing
+C02154,Bargain hunters
+C02155,Bargain hunters
+C02156,Occasional premium
+C02157,Lapsing
+C02158,Lapsing
+C02159,Lapsing
+C02160,Lapsing
+C02161,Occasional premium
+C02162,Lapsing
+C02163,Loyal high-value
+C02164,Occasional premium
+C02165,Bargain hunters
+C02166,Lapsing
+C02167,Lapsing
+C02168,Lapsing
+C02169,Loyal high-value
+C02170,Loyal high-value
+C02171,Lapsing
+C02172,Loyal high-value
+C02173,Bargain hunters
+C02174,Lapsing
+C02175,Lapsing
+C02176,Lapsing
+C02177,Loyal high-value
+C02178,Lapsing
+C02179,Lapsing
+C02180,Bargain hunters
+C02181,Bargain hunters
+C02182,Loyal high-value
+C02183,Loyal high-value
+C02184,Occasional premium
+C02185,Occasional premium
+C02186,Lapsing
+C02187,Occasional premium
+C02188,Loyal high-value
+C02189,Bargain hunters
+C02190,Loyal high-value
+C02191,Loyal high-value
+C02192,Loyal high-value
+C02193,Loyal high-value
+C02194,Bargain hunters
+C02195,Lapsing
+C02196,Occasional premium
+C02197,Loyal high-value
+C02198,Lapsing
+C02199,Bargain hunters
+C02200,Lapsing
+C02201,Lapsing
+C02202,Bargain hunters
+C02203,Loyal high-value
+C02204,Bargain hunters
+C02205,Bargain hunters
+C02206,Lapsing
+C02207,Lapsing
+C02208,Lapsing
+C02209,Bargain hunters
+C02210,Occasional premium
+C02211,Lapsing
+C02212,Lapsing
+C02213,Occasional premium
+C02214,Occasional premium
+C02215,Bargain hunters
+C02216,Lapsing
+C02217,Lapsing
+C02218,Bargain hunters
+C02219,Bargain hunters
+C02220,Loyal high-value
+C02221,Lapsing
+C02222,Occasional premium
+C02223,Bargain hunters
+C02224,Loyal high-value
+C02225,Bargain hunters
+C02226,Bargain hunters
+C02227,Lapsing
+C02228,Loyal high-value
+C02229,Bargain hunters
+C02230,Occasional premium
+C02231,Lapsing
+C02232,Lapsing
+C02233,Occasional premium
+C02234,Bargain hunters
+C02235,Bargain hunters
+C02236,Bargain hunters
+C02237,Lapsing
+C02238,Lapsing
+C02239,Lapsing
+C02240,Lapsing
+C02241,Bargain hunters
+C02242,Loyal high-value
+C02243,Bargain hunters
+C02244,Lapsing
+C02245,Occasional premium
+C02246,Occasional premium
+C02247,Bargain hunters
+C02248,Bargain hunters
+C02249,Lapsing
+C02250,Loyal high-value
+C02251,Bargain hunters
+C02252,Occasional premium
+C02253,Loyal high-value
+C02254,Occasional premium
+C02255,Bargain hunters
+C02256,Bargain hunters
+C02257,Lapsing
+C02258,Lapsing
+C02259,Lapsing
+C02260,Lapsing
+C02261,Lapsing
+C02262,Occasional premium
+C02263,Loyal high-value
+C02264,Loyal high-value
+C02265,Bargain hunters
+C02266,Occasional premium
+C02267,Bargain hunters
+C02268,Lapsing
+C02269,Bargain hunters
+C02270,Lapsing
+C02271,Lapsing
+C02272,Bargain hunters
+C02273,Lapsing
+C02274,Occasional premium
+C02275,Lapsing
+C02276,Lapsing
+C02277,Occasional premium
+C02278,Bargain hunters
+C02279,Occasional premium
+C02280,Lapsing
+C02281,Bargain hunters
+C02282,Lapsing
+C02283,Lapsing
+C02284,Occasional premium
+C02285,Loyal high-value
+C02286,Lapsing
+C02287,Loyal high-value
+C02288,Occasional premium
+C02289,Bargain hunters
+C02290,Bargain hunters
+C02291,Loyal high-value
+C02292,Bargain hunters
+C02293,Bargain hunters
+C02294,Bargain hunters
+C02295,Bargain hunters
+C02296,Lapsing
+C02297,Occasional premium
+C02298,Bargain hunters
+C02299,Occasional premium
+C02300,Bargain hunters
+C02301,Loyal high-value
+C02302,Lapsing
+C02303,Lapsing
+C02304,Occasional premium
+C02305,Bargain hunters
+C02306,Loyal high-value
+C02307,Bargain hunters
+C02308,Bargain hunters
+C02309,Loyal high-value
+C02310,Bargain hunters
+C02311,Loyal high-value
+C02312,Lapsing
+C02313,Lapsing
+C02314,Bargain hunters
+C02315,Bargain hunters
+C02316,Lapsing
+C02317,Occasional premium
+C02318,Loyal high-value
+C02319,Lapsing
+C02320,Bargain hunters
+C02321,Lapsing
+C02322,Loyal high-value
+C02323,Occasional premium
+C02324,Bargain hunters
+C02325,Loyal high-value
+C02326,Occasional premium
+C02327,Lapsing
+C02328,Loyal high-value
+C02329,Occasional premium
+C02330,Lapsing
+C02331,Bargain hunters
+C02332,Lapsing
+C02333,Lapsing
+C02334,Bargain hunters
+C02335,Occasional premium
+C02336,Lapsing
+C02337,Loyal high-value
+C02338,Lapsing
+C02339,Lapsing
+C02340,Loyal high-value
+C02341,Lapsing
+C02342,Bargain hunters
+C02343,Bargain hunters
+C02344,Bargain hunters
+C02345,Occasional premium
+C02346,Loyal high-value
+C02347,Lapsing
+C02348,Lapsing
+C02349,Loyal high-value
+C02350,Bargain hunters
+C02351,Lapsing
+C02352,Lapsing
+C02353,Bargain hunters
+C02354,Lapsing
+C02355,Occasional premium
+C02356,Occasional premium
+C02357,Lapsing
+C02358,Lapsing
+C02359,Bargain hunters
+C02360,Bargain hunters
+C02361,Loyal high-value
+C02362,Lapsing
+C02363,Bargain hunters
+C02364,Loyal high-value
+C02365,Bargain hunters
+C02366,Bargain hunters
+C02367,Lapsing
+C02368,Bargain hunters
+C02369,Loyal high-value
+C02370,Lapsing
+C02371,Lapsing
+C02372,Loyal high-value
+C02373,Bargain hunters
+C02374,Lapsing
+C02375,Occasional premium
+C02376,Lapsing
+C02377,Occasional premium
+C02378,Bargain hunters
+C02379,Loyal high-value
+C02380,Bargain hunters
+C02381,Lapsing
+C02382,Occasional premium
+C02383,Occasional premium
+C02384,Lapsing
+C02385,Loyal high-value
+C02386,Lapsing
+C02387,Occasional premium
+C02388,Loyal high-value
+C02389,Occasional premium
+C02390,Loyal high-value
+C02391,Lapsing
+C02392,Loyal high-value
+C02393,Bargain hunters
+C02394,Occasional premium
+C02395,Lapsing
+C02396,Bargain hunters
+C02397,Lapsing
+C02398,Bargain hunters
+C02399,Bargain hunters
+C02400,Occasional premium
+C02401,Occasional premium
+C02402,Bargain hunters
+C02403,Lapsing
+C02404,Loyal high-value
+C02405,Bargain hunters
+C02406,Lapsing
+C02407,Lapsing
+C02408,Occasional premium
+C02409,Lapsing
+C02410,Loyal high-value
+C02411,Occasional premium
+C02412,Bargain hunters
+C02413,Occasional premium
+C02414,Lapsing
+C02415,Bargain hunters
+C02416,Bargain hunters
+C02417,Occasional premium
+C02418,Lapsing
+C02419,Loyal high-value
+C02420,Lapsing
+C02421,Bargain hunters
+C02422,Lapsing
+C02423,Lapsing
+C02424,Bargain hunters
+C02425,Loyal high-value
+C02426,Lapsing
+C02427,Lapsing
+C02428,Loyal high-value
+C02429,Loyal high-value
+C02430,Lapsing
+C02431,Occasional premium
+C02432,Lapsing
+C02433,Lapsing
+C02434,Loyal high-value
+C02435,Occasional premium
+C02436,Loyal high-value
+C02437,Bargain hunters
+C02438,Occasional premium
+C02439,Lapsing
+C02440,Lapsing
+C02441,Bargain hunters
+C02442,Bargain hunters
+C02443,Occasional premium
+C02444,Bargain hunters
+C02445,Lapsing
+C02446,Loyal high-value
+C02447,Bargain hunters
+C02448,Lapsing
+C02449,Loyal high-value
+C02450,Occasional premium
+C02451,Occasional premium
+C02452,Lapsing
+C02453,Loyal high-value
+C02454,Bargain hunters
+C02455,Loyal high-value
+C02456,Occasional premium
+C02457,Lapsing
+C02458,Lapsing
+C02459,Loyal high-value
+C02460,Occasional premium
+C02461,Occasional premium
+C02462,Loyal high-value
+C02463,Loyal high-value
+C02464,Lapsing
+C02465,Bargain hunters
+C02466,Lapsing
+C02467,Bargain hunters
+C02468,Lapsing
+C02469,Occasional premium
+C02470,Bargain hunters
+C02471,Lapsing
+C02472,Occasional premium
+C02473,Bargain hunters
+C02474,Occasional premium
+C02475,Bargain hunters
+C02476,Bargain hunters
+C02477,Bargain hunters
+C02478,Loyal high-value
+C02479,Loyal high-value
+C02480,Lapsing
+C02481,Loyal high-value
+C02482,Loyal high-value
+C02483,Lapsing
+C02484,Bargain hunters
+C02485,Occasional premium
+C02486,Bargain hunters
+C02487,Lapsing
+C02488,Bargain hunters
+C02489,Occasional premium
+C02490,Bargain hunters
+C02491,Bargain hunters
+C02492,Lapsing
+C02493,Lapsing
+C02494,Bargain hunters
+C02495,Loyal high-value
+C02496,Occasional premium
+C02497,Occasional premium
+C02498,Lapsing
+C02499,Lapsing
+C02500,Lapsing
+C02501,Occasional premium
+C02502,Lapsing
+C02503,Lapsing
+C02504,Bargain hunters
+C02505,Occasional premium
+C02506,Occasional premium
+C02507,Lapsing
+C02508,Lapsing
+C02509,Lapsing
+C02510,Lapsing
+C02511,Lapsing
+C02512,Loyal high-value
+C02513,Occasional premium
+C02514,Bargain hunters
+C02515,Lapsing
+C02516,Lapsing
+C02517,Loyal high-value
+C02518,Bargain hunters
+C02519,Bargain hunters
+C02520,Bargain hunters
+C02521,Bargain hunters
+C02522,Lapsing
+C02523,Lapsing
+C02524,Lapsing
+C02525,Occasional premium
+C02526,Loyal high-value
+C02527,Occasional premium
+C02528,Loyal high-value
+C02529,Lapsing
+C02530,Loyal high-value
+C02531,Loyal high-value
+C02532,Loyal high-value
+C02533,Bargain hunters
+C02534,Lapsing
+C02535,Bargain hunters
+C02536,Lapsing
+C02537,Bargain hunters
+C02538,Lapsing
+C02539,Bargain hunters
+C02540,Bargain hunters
+C02541,Bargain hunters
+C02542,Loyal high-value
+C02543,Lapsing
+C02544,Bargain hunters
+C02545,Loyal high-value
+C02546,Loyal high-value
+C02547,Lapsing
+C02548,Bargain hunters
+C02549,Occasional premium
+C02550,Loyal high-value
+C02551,Loyal high-value
+C02552,Loyal high-value
+C02553,Bargain hunters
+C02554,Bargain hunters
+C02555,Bargain hunters
+C02556,Bargain hunters
+C02557,Bargain hunters
+C02558,Bargain hunters
+C02559,Occasional premium
+C02560,Loyal high-value
+C02561,Bargain hunters
+C02562,Loyal high-value
+C02563,Lapsing
+C02564,Loyal high-value
+C02565,Loyal high-value
+C02566,Bargain hunters
+C02567,Lapsing
+C02568,Lapsing
+C02569,Bargain hunters
+C02570,Loyal high-value
+C02571,Lapsing
+C02572,Bargain hunters
+C02573,Occasional premium
+C02574,Occasional premium
+C02575,Loyal high-value
+C02576,Lapsing
+C02577,Bargain hunters
+C02578,Lapsing
+C02579,Lapsing
+C02580,Lapsing
+C02581,Lapsing
+C02582,Loyal high-value
+C02583,Occasional premium
+C02584,Bargain hunters
+C02585,Lapsing
+C02586,Lapsing
+C02587,Lapsing
+C02588,Bargain hunters
+C02589,Bargain hunters
+C02590,Occasional premium
+C02591,Occasional premium
+C02592,Lapsing
+C02593,Loyal high-value
+C02594,Loyal high-value
+C02595,Bargain hunters
+C02596,Bargain hunters
+C02597,Bargain hunters
+C02598,Occasional premium
+C02599,Occasional premium
+C02600,Lapsing
+C02601,Bargain hunters
+C02602,Bargain hunters
+C02603,Loyal high-value
+C02604,Loyal high-value
+C02605,Loyal high-value
+C02606,Bargain hunters
+C02607,Occasional premium
+C02608,Loyal high-value
+C02609,Occasional premium
+C02610,Lapsing
+C02611,Lapsing
+C02612,Bargain hunters
+C02613,Lapsing
+C02614,Lapsing
+C02615,Lapsing
+C02616,Lapsing
+C02617,Bargain hunters
+C02618,Lapsing
+C02619,Bargain hunters
+C02620,Lapsing
+C02621,Bargain hunters
+C02622,Lapsing
+C02623,Bargain hunters
+C02624,Loyal high-value
+C02625,Bargain hunters
+C02626,Lapsing
+C02627,Bargain hunters
+C02628,Bargain hunters
+C02629,Bargain hunters
+C02630,Lapsing
+C02631,Loyal high-value
+C02632,Occasional premium
+C02633,Loyal high-value
+C02634,Occasional premium
+C02635,Loyal high-value
+C02636,Occasional premium
+C02637,Occasional premium
+C02638,Lapsing
+C02639,Lapsing
+C02640,Loyal high-value
+C02641,Lapsing
+C02642,Lapsing
+C02643,Bargain hunters
+C02644,Occasional premium
+C02645,Loyal high-value
+C02646,Lapsing
+C02647,Lapsing
+C02648,Bargain hunters
+C02649,Lapsing
+C02650,Occasional premium
+C02651,Occasional premium
+C02652,Occasional premium
+C02653,Lapsing
+C02654,Loyal high-value
+C02655,Lapsing
+C02656,Bargain hunters
+C02657,Lapsing
+C02658,Loyal high-value
+C02659,Bargain hunters
+C02660,Bargain hunters
+C02661,Occasional premium
+C02662,Bargain hunters
+C02663,Bargain hunters
+C02664,Lapsing
+C02665,Occasional premium
+C02666,Bargain hunters
+C02667,Bargain hunters
+C02668,Occasional premium
+C02669,Occasional premium
+C02670,Bargain hunters
+C02671,Bargain hunters
+C02672,Occasional premium
+C02673,Lapsing
+C02674,Bargain hunters
+C02675,Occasional premium
+C02676,Bargain hunters
+C02677,Bargain hunters
+C02678,Bargain hunters
+C02679,Lapsing
+C02680,Lapsing
+C02681,Loyal high-value
+C02682,Lapsing
+C02683,Bargain hunters
+C02684,Lapsing
+C02685,Lapsing
+C02686,Occasional premium
+C02687,Occasional premium
+C02688,Occasional premium
+C02689,Occasional premium
+C02690,Loyal high-value
+C02691,Lapsing
+C02692,Bargain hunters
+C02693,Lapsing
+C02694,Loyal high-value
+C02695,Bargain hunters
+C02696,Occasional premium
+C02697,Lapsing
+C02698,Loyal high-value
+C02699,Bargain hunters
+C02700,Occasional premium
+C02701,Occasional premium
+C02702,Bargain hunters
+C02703,Lapsing
+C02704,Lapsing
+C02705,Loyal high-value
+C02706,Bargain hunters
+C02707,Loyal high-value
+C02708,Lapsing
+C02709,Bargain hunters
+C02710,Occasional premium
+C02711,Bargain hunters
+C02712,Loyal high-value
+C02713,Bargain hunters
+C02714,Loyal high-value
+C02715,Lapsing
+C02716,Loyal high-value
+C02717,Lapsing
+C02718,Lapsing
+C02719,Loyal high-value
+C02720,Loyal high-value
+C02721,Bargain hunters
+C02722,Occasional premium
+C02723,Occasional premium
+C02724,Loyal high-value
+C02725,Loyal high-value
+C02726,Lapsing
+C02727,Loyal high-value
+C02728,Occasional premium
+C02729,Lapsing
+C02730,Occasional premium
+C02731,Lapsing
+C02732,Lapsing
+C02733,Lapsing
+C02734,Lapsing
+C02735,Bargain hunters
+C02736,Lapsing
+C02737,Loyal high-value
+C02738,Lapsing
+C02739,Occasional premium
+C02740,Lapsing
+C02741,Loyal high-value
+C02742,Lapsing
+C02743,Lapsing
+C02744,Bargain hunters
+C02745,Occasional premium
+C02746,Bargain hunters
+C02747,Loyal high-value
+C02748,Lapsing
+C02749,Lapsing
+C02750,Lapsing
+C02751,Lapsing
+C02752,Lapsing
+C02753,Lapsing
+C02754,Bargain hunters
+C02755,Bargain hunters
+C02756,Bargain hunters
+C02757,Bargain hunters
+C02758,Occasional premium
+C02759,Bargain hunters
+C02760,Bargain hunters
+C02761,Lapsing
+C02762,Lapsing
+C02763,Bargain hunters
+C02764,Lapsing
+C02765,Occasional premium
+C02766,Occasional premium
+C02767,Occasional premium
+C02768,Lapsing
+C02769,Bargain hunters
+C02770,Bargain hunters
+C02771,Occasional premium
+C02772,Lapsing
+C02773,Lapsing
+C02774,Occasional premium
+C02775,Occasional premium
+C02776,Occasional premium
+C02777,Occasional premium
+C02778,Loyal high-value
+C02779,Bargain hunters
+C02780,Bargain hunters
+C02781,Loyal high-value
+C02782,Loyal high-value
+C02783,Bargain hunters
+C02784,Occasional premium
+C02785,Lapsing
+C02786,Occasional premium
+C02787,Occasional premium
+C02788,Bargain hunters
+C02789,Lapsing
+C02790,Bargain hunters
+C02791,Occasional premium
+C02792,Lapsing
+C02793,Loyal high-value
+C02794,Occasional premium
+C02795,Loyal high-value
+C02796,Bargain hunters
+C02797,Bargain hunters
+C02798,Loyal high-value
+C02799,Lapsing
+C02800,Lapsing
+C02801,Loyal high-value
+C02802,Loyal high-value
+C02803,Bargain hunters
+C02804,Occasional premium
+C02805,Lapsing
+C02806,Lapsing
+C02807,Bargain hunters
+C02808,Bargain hunters
+C02809,Bargain hunters
+C02810,Lapsing
+C02811,Lapsing
+C02812,Bargain hunters
+C02813,Occasional premium
+C02814,Bargain hunters
+C02815,Occasional premium
+C02816,Occasional premium
+C02817,Occasional premium
+C02818,Lapsing
+C02819,Loyal high-value
+C02820,Bargain hunters
+C02821,Lapsing
+C02822,Lapsing
+C02823,Occasional premium
+C02824,Bargain hunters
+C02825,Loyal high-value
+C02826,Loyal high-value
+C02827,Lapsing
+C02828,Lapsing
+C02829,Occasional premium
+C02830,Lapsing
+C02831,Bargain hunters
+C02832,Lapsing
+C02833,Lapsing
+C02834,Occasional premium
+C02835,Loyal high-value
+C02836,Lapsing
+C02837,Bargain hunters
+C02838,Lapsing
+C02839,Lapsing
+C02840,Lapsing
+C02841,Loyal high-value
+C02842,Lapsing
+C02843,Loyal high-value
+C02844,Lapsing
+C02845,Bargain hunters
+C02846,Lapsing
+C02847,Bargain hunters
+C02848,Occasional premium
+C02849,Bargain hunters
+C02850,Lapsing
+C02851,Lapsing
+C02852,Lapsing
+C02853,Occasional premium
+C02854,Occasional premium
+C02855,Lapsing
+C02856,Occasional premium
+C02857,Bargain hunters
+C02858,Occasional premium
+C02859,Loyal high-value
+C02860,Bargain hunters
+C02861,Bargain hunters
+C02862,Lapsing
+C02863,Occasional premium
+C02864,Lapsing
+C02865,Lapsing
+C02866,Bargain hunters
+C02867,Bargain hunters
+C02868,Bargain hunters
+C02869,Loyal high-value
+C02870,Bargain hunters
+C02871,Loyal high-value
+C02872,Occasional premium
+C02873,Bargain hunters
+C02874,Bargain hunters
+C02875,Occasional premium
+C02876,Lapsing
+C02877,Loyal high-value
+C02878,Loyal high-value
+C02879,Bargain hunters
+C02880,Bargain hunters
+C02881,Loyal high-value
+C02882,Occasional premium
+C02883,Bargain hunters
+C02884,Occasional premium
+C02885,Bargain hunters
+C02886,Bargain hunters
+C02887,Bargain hunters
+C02888,Occasional premium
+C02889,Bargain hunters
+C02890,Loyal high-value
+C02891,Bargain hunters
+C02892,Occasional premium
+C02893,Bargain hunters
+C02894,Bargain hunters
+C02895,Lapsing
+C02896,Loyal high-value
+C02897,Loyal high-value
+C02898,Occasional premium
+C02899,Bargain hunters
+C02900,Loyal high-value
+C02901,Lapsing
+C02902,Loyal high-value
+C02903,Lapsing
+C02904,Loyal high-value
+C02905,Bargain hunters
+C02906,Bargain hunters
+C02907,Bargain hunters
+C02908,Occasional premium
+C02909,Bargain hunters
+C02910,Bargain hunters
+C02911,Occasional premium
+C02912,Lapsing
+C02913,Occasional premium
+C02914,Bargain hunters
+C02915,Bargain hunters
+C02916,Lapsing
+C02917,Occasional premium
+C02918,Loyal high-value
+C02919,Lapsing
+C02920,Loyal high-value
+C02921,Lapsing
+C02922,Lapsing
+C02923,Bargain hunters
+C02924,Loyal high-value
+C02925,Bargain hunters
+C02926,Lapsing
+C02927,Loyal high-value
+C02928,Bargain hunters
+C02929,Bargain hunters
+C02930,Bargain hunters
+C02931,Loyal high-value
+C02932,Bargain hunters
+C02933,Lapsing
+C02934,Lapsing
+C02935,Lapsing
+C02936,Bargain hunters
+C02937,Bargain hunters
+C02938,Bargain hunters
+C02939,Bargain hunters
+C02940,Loyal high-value
+C02941,Lapsing
+C02942,Bargain hunters
+C02943,Loyal high-value
+C02944,Loyal high-value
+C02945,Lapsing
+C02946,Lapsing
+C02947,Bargain hunters
+C02948,Loyal high-value
+C02949,Lapsing
+C02950,Occasional premium
+C02951,Lapsing
+C02952,Bargain hunters
+C02953,Lapsing
+C02954,Bargain hunters
+C02955,Occasional premium
+C02956,Occasional premium
+C02957,Occasional premium
+C02958,Lapsing
+C02959,Bargain hunters
+C02960,Occasional premium
+C02961,Lapsing
+C02962,Loyal high-value
+C02963,Bargain hunters
+C02964,Loyal high-value
+C02965,Occasional premium
+C02966,Bargain hunters
+C02967,Bargain hunters
+C02968,Occasional premium
+C02969,Loyal high-value
+C02970,Bargain hunters
+C02971,Lapsing
+C02972,Lapsing
+C02973,Bargain hunters
+C02974,Loyal high-value
+C02975,Lapsing
+C02976,Lapsing
+C02977,Lapsing
+C02978,Lapsing
+C02979,Occasional premium
+C02980,Lapsing
+C02981,Bargain hunters
+C02982,Occasional premium
+C02983,Occasional premium
+C02984,Lapsing
+C02985,Bargain hunters
+C02986,Lapsing
+C02987,Occasional premium
+C02988,Bargain hunters
+C02989,Loyal high-value
+C02990,Loyal high-value
+C02991,Lapsing
+C02992,Bargain hunters
+C02993,Lapsing
+C02994,Lapsing
+C02995,Occasional premium
+C02996,Lapsing
+C02997,Occasional premium
+C02998,Occasional premium
+C02999,Bargain hunters
+C03000,Lapsing
+C03001,Loyal high-value
+C03002,Lapsing
+C03003,Loyal high-value
+C03004,Occasional premium
+C03005,Loyal high-value
+C03006,Lapsing
+C03007,Occasional premium
+C03008,Lapsing
+C03009,Lapsing
+C03010,Occasional premium
+C03011,Occasional premium
+C03012,Lapsing
+C03013,Bargain hunters
+C03014,Occasional premium
+C03015,Lapsing
+C03016,Occasional premium
+C03017,Loyal high-value
+C03018,Lapsing
+C03019,Lapsing
+C03020,Lapsing
+C03021,Lapsing
+C03022,Occasional premium
+C03023,Bargain hunters
+C03024,Bargain hunters
+C03025,Bargain hunters
+C03026,Lapsing
+C03027,Lapsing
+C03028,Bargain hunters
+C03029,Lapsing
+C03030,Loyal high-value
+C03031,Occasional premium
+C03032,Loyal high-value
+C03033,Occasional premium
+C03034,Lapsing
+C03035,Occasional premium
+C03036,Bargain hunters
+C03037,Occasional premium
+C03038,Loyal high-value
+C03039,Lapsing
+C03040,Bargain hunters
+C03041,Occasional premium
+C03042,Occasional premium
+C03043,Lapsing
+C03044,Loyal high-value
+C03045,Loyal high-value
+C03046,Lapsing
+C03047,Bargain hunters
+C03048,Lapsing
+C03049,Bargain hunters
+C03050,Loyal high-value
+C03051,Loyal high-value
+C03052,Occasional premium
+C03053,Occasional premium
+C03054,Occasional premium
+C03055,Lapsing
+C03056,Lapsing
+C03057,Bargain hunters
+C03058,Bargain hunters
+C03059,Bargain hunters
+C03060,Bargain hunters
+C03061,Loyal high-value
+C03062,Loyal high-value
+C03063,Loyal high-value
+C03064,Occasional premium
+C03065,Loyal high-value
+C03066,Bargain hunters
+C03067,Lapsing
+C03068,Bargain hunters
+C03069,Lapsing
+C03070,Occasional premium
+C03071,Bargain hunters
+C03072,Bargain hunters
+C03073,Lapsing
+C03074,Occasional premium
+C03075,Loyal high-value
+C03076,Loyal high-value
+C03077,Bargain hunters
+C03078,Loyal high-value
+C03079,Occasional premium
+C03080,Bargain hunters
+C03081,Bargain hunters
+C03082,Loyal high-value
+C03083,Bargain hunters
+C03084,Lapsing
+C03085,Loyal high-value
+C03086,Loyal high-value
+C03087,Occasional premium
+C03088,Bargain hunters
+C03089,Loyal high-value
+C03090,Bargain hunters
+C03091,Occasional premium
+C03092,Bargain hunters
+C03093,Lapsing
+C03094,Loyal high-value
+C03095,Lapsing
+C03096,Lapsing
+C03097,Lapsing
+C03098,Occasional premium
+C03099,Loyal high-value
+C03100,Bargain hunters
+C03101,Bargain hunters
+C03102,Lapsing
+C03103,Bargain hunters
+C03104,Occasional premium
+C03105,Lapsing
+C03106,Bargain hunters
+C03107,Lapsing
+C03108,Occasional premium
+C03109,Bargain hunters
+C03110,Bargain hunters
+C03111,Bargain hunters
+C03112,Lapsing
+C03113,Loyal high-value
+C03114,Bargain hunters
+C03115,Lapsing
+C03116,Lapsing
+C03117,Bargain hunters
+C03118,Bargain hunters
+C03119,Bargain hunters
+C03120,Bargain hunters
+C03121,Occasional premium
+C03122,Occasional premium
+C03123,Loyal high-value
+C03124,Lapsing
+C03125,Loyal high-value
+C03126,Loyal high-value
+C03127,Bargain hunters
+C03128,Loyal high-value
+C03129,Lapsing
+C03130,Lapsing
+C03131,Bargain hunters
+C03132,Occasional premium
+C03133,Loyal high-value
+C03134,Bargain hunters
+C03135,Lapsing
+C03136,Loyal high-value
+C03137,Lapsing
+C03138,Loyal high-value
+C03139,Occasional premium
+C03140,Bargain hunters
+C03141,Bargain hunters
+C03142,Bargain hunters
+C03143,Occasional premium
+C03144,Bargain hunters
+C03145,Lapsing
+C03146,Occasional premium
+C03147,Bargain hunters
+C03148,Lapsing
+C03149,Occasional premium
+C03150,Lapsing
+C03151,Bargain hunters
+C03152,Occasional premium
+C03153,Loyal high-value
+C03154,Lapsing
+C03155,Bargain hunters
+C03156,Occasional premium
+C03157,Bargain hunters
+C03158,Lapsing
+C03159,Lapsing
+C03160,Loyal high-value
+C03161,Loyal high-value
+C03162,Lapsing
+C03163,Lapsing
+C03164,Occasional premium
+C03165,Occasional premium
+C03166,Occasional premium
+C03167,Bargain hunters
+C03168,Bargain hunters
+C03169,Loyal high-value
+C03170,Lapsing
+C03171,Bargain hunters
+C03172,Lapsing
+C03173,Lapsing
+C03174,Bargain hunters
+C03175,Loyal high-value
+C03176,Bargain hunters
+C03177,Lapsing
+C03178,Occasional premium
+C03179,Lapsing
+C03180,Lapsing
+C03181,Lapsing
+C03182,Lapsing
+C03183,Lapsing
+C03184,Lapsing
+C03185,Lapsing
+C03186,Lapsing
+C03187,Bargain hunters
+C03188,Bargain hunters
+C03189,Bargain hunters
+C03190,Bargain hunters
+C03191,Occasional premium
+C03192,Lapsing
+C03193,Bargain hunters
+C03194,Occasional premium
+C03195,Bargain hunters
+C03196,Bargain hunters
+C03197,Bargain hunters
+C03198,Bargain hunters
+C03199,Loyal high-value
+C03200,Lapsing
+C03201,Occasional premium
+C03202,Lapsing
+C03203,Loyal high-value
+C03204,Bargain hunters
+C03205,Lapsing
+C03206,Loyal high-value
+C03207,Lapsing
+C03208,Loyal high-value
+C03209,Lapsing
+C03210,Occasional premium
+C03211,Bargain hunters
+C03212,Bargain hunters
+C03213,Bargain hunters
+C03214,Occasional premium
+C03215,Lapsing
+C03216,Occasional premium
+C03217,Bargain hunters
+C03218,Loyal high-value
+C03219,Loyal high-value
+C03220,Bargain hunters
+C03221,Loyal high-value
+C03222,Lapsing
+C03223,Occasional premium
+C03224,Loyal high-value
+C03225,Lapsing
+C03226,Occasional premium
+C03227,Bargain hunters
+C03228,Bargain hunters
+C03229,Lapsing
+C03230,Bargain hunters
+C03231,Loyal high-value
+C03232,Loyal high-value
+C03233,Lapsing
+C03234,Bargain hunters
+C03235,Lapsing
+C03236,Lapsing
+C03237,Bargain hunters
+C03238,Bargain hunters
+C03239,Loyal high-value
+C03240,Loyal high-value
+C03241,Occasional premium
+C03242,Loyal high-value
+C03243,Lapsing
+C03244,Lapsing
+C03245,Bargain hunters
+C03246,Bargain hunters
+C03247,Lapsing
+C03248,Bargain hunters
+C03249,Lapsing
+C03250,Loyal high-value
+C03251,Bargain hunters
+C03252,Bargain hunters
+C03253,Lapsing
+C03254,Bargain hunters
+C03255,Lapsing
+C03256,Lapsing
+C03257,Bargain hunters
+C03258,Occasional premium
+C03259,Bargain hunters
+C03260,Loyal high-value
+C03261,Loyal high-value
+C03262,Lapsing
+C03263,Bargain hunters
+C03264,Occasional premium
+C03265,Loyal high-value
+C03266,Lapsing
+C03267,Occasional premium
+C03268,Loyal high-value
+C03269,Occasional premium
+C03270,Lapsing
+C03271,Occasional premium
+C03272,Lapsing
+C03273,Occasional premium
+C03274,Bargain hunters
+C03275,Lapsing
+C03276,Bargain hunters
+C03277,Occasional premium
+C03278,Loyal high-value
+C03279,Lapsing
+C03280,Lapsing
+C03281,Bargain hunters
+C03282,Loyal high-value
+C03283,Lapsing
+C03284,Lapsing
+C03285,Bargain hunters
+C03286,Bargain hunters
+C03287,Lapsing
+C03288,Occasional premium
+C03289,Occasional premium
+C03290,Loyal high-value
+C03291,Occasional premium
+C03292,Lapsing
+C03293,Bargain hunters
+C03294,Lapsing
+C03295,Occasional premium
+C03296,Loyal high-value
+C03297,Occasional premium
+C03298,Bargain hunters
+C03299,Bargain hunters
+C03300,Bargain hunters
+C03301,Loyal high-value
+C03302,Bargain hunters
+C03303,Loyal high-value
+C03304,Lapsing
+C03305,Loyal high-value
+C03306,Lapsing
+C03307,Bargain hunters
+C03308,Occasional premium
+C03309,Loyal high-value
+C03310,Lapsing
+C03311,Lapsing
+C03312,Bargain hunters
+C03313,Bargain hunters
+C03314,Occasional premium
+C03315,Bargain hunters
+C03316,Occasional premium
+C03317,Loyal high-value
+C03318,Bargain hunters
+C03319,Loyal high-value
+C03320,Lapsing
+C03321,Lapsing
+C03322,Bargain hunters
+C03323,Occasional premium
+C03324,Bargain hunters
+C03325,Lapsing
+C03326,Lapsing
+C03327,Lapsing
+C03328,Lapsing
+C03329,Bargain hunters
+C03330,Lapsing
+C03331,Occasional premium
+C03332,Lapsing
+C03333,Lapsing
+C03334,Occasional premium
+C03335,Bargain hunters
+C03336,Lapsing
+C03337,Bargain hunters
+C03338,Lapsing
+C03339,Lapsing
+C03340,Bargain hunters
+C03341,Lapsing
+C03342,Lapsing
+C03343,Lapsing
+C03344,Loyal high-value
+C03345,Lapsing
+C03346,Occasional premium
+C03347,Loyal high-value
+C03348,Bargain hunters
+C03349,Bargain hunters
+C03350,Occasional premium
+C03351,Bargain hunters
+C03352,Loyal high-value
+C03353,Lapsing
+C03354,Occasional premium
+C03355,Occasional premium
+C03356,Occasional premium
+C03357,Occasional premium
+C03358,Bargain hunters
+C03359,Lapsing
+C03360,Lapsing
+C03361,Bargain hunters
+C03362,Lapsing
+C03363,Loyal high-value
+C03364,Lapsing
+C03365,Bargain hunters
+C03366,Bargain hunters
+C03367,Bargain hunters
+C03368,Occasional premium
+C03369,Occasional premium
+C03370,Bargain hunters
+C03371,Lapsing
+C03372,Bargain hunters
+C03373,Loyal high-value
+C03374,Bargain hunters
+C03375,Bargain hunters
+C03376,Bargain hunters
+C03377,Loyal high-value
+C03378,Occasional premium
+C03379,Loyal high-value
+C03380,Bargain hunters
+C03381,Occasional premium
+C03382,Loyal high-value
+C03383,Occasional premium
+C03384,Bargain hunters
+C03385,Bargain hunters
+C03386,Bulk buyer
+C03387,Lapsing
+C03388,Bargain hunters
+C03389,Loyal high-value
+C03390,Bargain hunters
+C03391,Loyal high-value
+C03392,Occasional premium
+C03393,Lapsing
+C03394,Bargain hunters
+C03395,Bargain hunters
+C03396,Bargain hunters
+C03397,Lapsing
+C03398,Bargain hunters
+C03399,Bargain hunters
+C03400,Occasional premium
+C03401,Bargain hunters
+C03402,Occasional premium
+C03403,Loyal high-value
+C03404,Bargain hunters
+C03405,Bargain hunters
+C03406,Occasional premium
+C03407,Bargain hunters
+C03408,Bargain hunters
+C03409,Bargain hunters
+C03410,Bargain hunters
+C03411,Lapsing
+C03412,Loyal high-value
+C03413,Loyal high-value
+C03414,Bargain hunters
+C03415,Loyal high-value
+C03416,Bargain hunters
+C03417,Bargain hunters
+C03418,Lapsing
+C03419,Lapsing
+C03420,Lapsing
+C03421,Lapsing
+C03422,Bargain hunters
+C03423,Lapsing
+C03424,Lapsing
+C03425,Lapsing
+C03426,Bargain hunters
+C03427,Lapsing
+C03428,Bargain hunters
+C03429,Bargain hunters
+C03430,Bargain hunters
+C03431,Occasional premium
+C03432,Lapsing
+C03433,Occasional premium
+C03434,Lapsing
+C03435,Bargain hunters
+C03436,Loyal high-value
+C03437,Lapsing
+C03438,Bargain hunters
+C03439,Lapsing
+C03440,Bargain hunters
+C03441,Lapsing
+C03442,Lapsing
+C03443,Bargain hunters
+C03444,Lapsing
+C03445,Occasional premium
+C03446,Loyal high-value
+C03447,Loyal high-value
+C03448,Loyal high-value
+C03449,Lapsing
+C03450,Occasional premium
+C03451,Lapsing
+C03452,Lapsing
+C03453,Lapsing
+C03454,Lapsing
+C03455,Occasional premium
+C03456,Bargain hunters
+C03457,Loyal high-value
+C03458,Loyal high-value
+C03459,Occasional premium
+C03460,Loyal high-value
+C03461,Lapsing
+C03462,Bargain hunters
+C03463,Occasional premium
+C03464,Bargain hunters
+C03465,Lapsing
+C03466,Bargain hunters
+C03467,Occasional premium
+C03468,Lapsing
+C03469,Occasional premium
+C03470,Occasional premium
+C03471,Lapsing
+C03472,Bargain hunters
+C03473,Lapsing
+C03474,Lapsing
+C03475,Loyal high-value
+C03476,Bargain hunters
+C03477,Loyal high-value
+C03478,Bargain hunters
+C03479,Loyal high-value
+C03480,Lapsing
+C03481,Loyal high-value
+C03482,Bargain hunters
+C03483,Lapsing
+C03484,Occasional premium
+C03485,Bargain hunters
+C03486,Lapsing
+C03487,Loyal high-value
+C03488,Lapsing
+C03489,Occasional premium
+C03490,Bargain hunters
+C03491,Lapsing
+C03492,Bargain hunters
+C03493,Lapsing
+C03494,Occasional premium
+C03495,Lapsing
+C03496,Loyal high-value
+C03497,Bargain hunters
+C03498,Lapsing
+C03499,Bargain hunters
+C03500,Bargain hunters
+C03501,Lapsing
+C03502,Occasional premium
+C03503,Bargain hunters
+C03504,Loyal high-value
+C03505,Bargain hunters
+C03506,Bargain hunters
+C03507,Loyal high-value
+C03508,Lapsing
+C03509,Bargain hunters
+C03510,Bargain hunters
+C03511,Lapsing
+C03512,Bargain hunters
+C03513,Lapsing
+C03514,Lapsing
+C03515,Occasional premium
+C03516,Loyal high-value
+C03517,Lapsing
+C03518,Occasional premium
+C03519,Occasional premium
+C03520,Bargain hunters
+C03521,Bargain hunters
+C03522,Bargain hunters
+C03523,Loyal high-value
+C03524,Occasional premium
+C03525,Lapsing
+C03526,Bargain hunters
+C03527,Lapsing
+C03528,Occasional premium
+C03529,Bargain hunters
+C03530,Bargain hunters
+C03531,Loyal high-value
+C03532,Lapsing
+C03533,Loyal high-value
+C03534,Occasional premium
+C03535,Bargain hunters
+C03536,Occasional premium
+C03537,Bargain hunters
+C03538,Loyal high-value
+C03539,Occasional premium
+C03540,Lapsing
+C03541,Lapsing
+C03542,Loyal high-value
+C03543,Lapsing
+C03544,Bargain hunters
+C03545,Bargain hunters
+C03546,Occasional premium
+C03547,Lapsing
+C03548,Occasional premium
+C03549,Bargain hunters
+C03550,Bargain hunters
+C03551,Loyal high-value
+C03552,Bargain hunters
+C03553,Bargain hunters
+C03554,Occasional premium
+C03555,Bargain hunters
+C03556,Bargain hunters
+C03557,Lapsing
+C03558,Lapsing
+C03559,Occasional premium
+C03560,Lapsing
+C03561,Occasional premium
+C03562,Lapsing
+C03563,Occasional premium
+C03564,Loyal high-value
+C03565,Bargain hunters
+C03566,Bargain hunters
+C03567,Lapsing
+C03568,Loyal high-value
+C03569,Lapsing
+C03570,Lapsing
+C03571,Lapsing
+C03572,Occasional premium
+C03573,Loyal high-value
+C03574,Loyal high-value
+C03575,Occasional premium
+C03576,Lapsing
+C03577,Bargain hunters
+C03578,Lapsing
+C03579,Bargain hunters
+C03580,Lapsing
+C03581,Occasional premium
+C03582,Bargain hunters
+C03583,Bargain hunters
+C03584,Bargain hunters
+C03585,Occasional premium
+C03586,Lapsing
+C03587,Loyal high-value
+C03588,Bargain hunters
+C03589,Bargain hunters
+C03590,Loyal high-value
+C03591,Bargain hunters
+C03592,Lapsing
+C03593,Bargain hunters
+C03594,Lapsing
+C03595,Lapsing
+C03596,Bargain hunters
+C03597,Lapsing
+C03598,Lapsing
+C03599,Bargain hunters
+C03600,Occasional premium
+C03601,Bargain hunters
+C03602,Lapsing
+C03603,Occasional premium
+C03604,Occasional premium
+C03605,Bargain hunters
+C03606,Lapsing
+C03607,Bargain hunters
+C03608,Bargain hunters
+C03609,Bargain hunters
+C03610,Lapsing
+C03611,Occasional premium
+C03612,Loyal high-value
+C03613,Occasional premium
+C03614,Occasional premium
+C03615,Loyal high-value
+C03616,Occasional premium
+C03617,Bargain hunters
+C03618,Lapsing
+C03619,Loyal high-value
+C03620,Loyal high-value
+C03621,Occasional premium
+C03622,Occasional premium
+C03623,Bargain hunters
+C03624,Lapsing
+C03625,Bargain hunters
+C03626,Lapsing
+C03627,Bargain hunters
+C03628,Lapsing
+C03629,Lapsing
+C03630,Lapsing
+C03631,Lapsing
+C03632,Loyal high-value
+C03633,Lapsing
+C03634,Occasional premium
+C03635,Loyal high-value
+C03636,Bargain hunters
+C03637,Bargain hunters
+C03638,Occasional premium
+C03639,Lapsing
+C03640,Lapsing
+C03641,Bargain hunters
+C03642,Lapsing
+C03643,Bargain hunters
+C03644,Bargain hunters
+C03645,Loyal high-value
+C03646,Bargain hunters
+C03647,Occasional premium
+C03648,Bargain hunters
+C03649,Lapsing
+C03650,Bargain hunters
+C03651,Lapsing
+C03652,Lapsing
+C03653,Lapsing
+C03654,Lapsing
+C03655,Occasional premium
+C03656,Bargain hunters
+C03657,Bargain hunters
+C03658,Bargain hunters
+C03659,Lapsing
+C03660,Loyal high-value
+C03661,Lapsing
+C03662,Bargain hunters
+C03663,Loyal high-value
+C03664,Bargain hunters
+C03665,Loyal high-value
+C03666,Loyal high-value
+C03667,Lapsing
+C03668,Loyal high-value
+C03669,Loyal high-value
+C03670,Lapsing
+C03671,Loyal high-value
+C03672,Lapsing
+C03673,Occasional premium
+C03674,Loyal high-value
+C03675,Bargain hunters
+C03676,Bargain hunters
+C03677,Loyal high-value
+C03678,Loyal high-value
+C03679,Bargain hunters
+C03680,Bargain hunters
+C03681,Loyal high-value
+C03682,Occasional premium
+C03683,Lapsing
+C03684,Lapsing
+C03685,Lapsing
+C03686,Bargain hunters
+C03687,Lapsing
+C03688,Lapsing
+C03689,Bargain hunters
+C03690,Loyal high-value
+C03691,Bargain hunters
+C03692,Lapsing
+C03693,Loyal high-value
+C03694,Lapsing
+C03695,Lapsing
+C03696,Lapsing
+C03697,Loyal high-value
+C03698,Loyal high-value
+C03699,Bargain hunters
+C03700,Bargain hunters
+C03701,Loyal high-value
+C03702,Bargain hunters
+C03703,Bargain hunters
+C03704,Bargain hunters
+C03705,Lapsing
+C03706,Lapsing
+C03707,Bargain hunters
+C03708,Bargain hunters
+C03709,Occasional premium
+C03710,Occasional premium
+C03711,Occasional premium
+C03712,Occasional premium
+C03713,Bargain hunters
+C03714,Bargain hunters
+C03715,Bargain hunters
+C03716,Loyal high-value
+C03717,Occasional premium
+C03718,Occasional premium
+C03719,Lapsing
+C03720,Loyal high-value
+C03721,Lapsing
+C03722,Loyal high-value
+C03723,Lapsing
+C03724,Occasional premium
+C03725,Bargain hunters
+C03726,Loyal high-value
+C03727,Loyal high-value
+C03728,Bargain hunters
+C03729,Bargain hunters
+C03730,Loyal high-value
+C03731,Loyal high-value
+C03732,Bargain hunters
+C03733,Lapsing
+C03734,Lapsing
+C03735,Loyal high-value
+C03736,Loyal high-value
+C03737,Occasional premium
+C03738,Bargain hunters
+C03739,Occasional premium
+C03740,Lapsing
+C03741,Bargain hunters
+C03742,Occasional premium
+C03743,Lapsing
+C03744,Lapsing
+C03745,Bargain hunters
+C03746,Occasional premium
+C03747,Occasional premium
+C03748,Lapsing
+C03749,Loyal high-value
+C03750,Loyal high-value
+C03751,Lapsing
+C03752,Lapsing
+C03753,Bargain hunters
+C03754,Bargain hunters
+C03755,Bargain hunters
+C03756,Occasional premium
+C03757,Loyal high-value
+C03758,Lapsing
+C03759,Occasional premium
+C03760,Lapsing
+C03761,Lapsing
+C03762,Lapsing
+C03763,Lapsing
+C03764,Lapsing
+C03765,Loyal high-value
+C03766,Lapsing
+C03767,Loyal high-value
+C03768,Lapsing
+C03769,Bargain hunters
+C03770,Bargain hunters
+C03771,Lapsing
+C03772,Occasional premium
+C03773,Lapsing
+C03774,Lapsing
+C03775,Lapsing
+C03776,Loyal high-value
+C03777,Bargain hunters
+C03778,Bargain hunters
+C03779,Lapsing
+C03780,Bargain hunters
+C03781,Loyal high-value
+C03782,Lapsing
+C03783,Bargain hunters
+C03784,Lapsing
+C03785,Bargain hunters
+C03786,Bargain hunters
+C03787,Lapsing
+C03788,Bargain hunters
+C03789,Lapsing
+C03790,Loyal high-value
+C03791,Lapsing
+C03792,Lapsing
+C03793,Occasional premium
+C03794,Lapsing
+C03795,Loyal high-value
+C03796,Occasional premium
+C03797,Occasional premium
+C03798,Occasional premium
+C03799,Bargain hunters
+C03800,Occasional premium
+C03801,Bargain hunters
+C03802,Lapsing
+C03803,Lapsing
+C03804,Lapsing
+C03805,Bargain hunters
+C03806,Lapsing
+C03807,Lapsing
+C03808,Bargain hunters
+C03809,Lapsing
+C03810,Lapsing
+C03811,Occasional premium
+C03812,Bargain hunters
+C03813,Loyal high-value
+C03814,Bargain hunters
+C03815,Lapsing
+C03816,Bargain hunters
+C03817,Lapsing
+C03818,Bargain hunters
+C03819,Lapsing
+C03820,Bargain hunters
+C03821,Loyal high-value
+C03822,Bargain hunters
+C03823,Lapsing
+C03824,Lapsing
+C03825,Lapsing
+C03826,Bargain hunters
+C03827,Occasional premium
+C03828,Loyal high-value
+C03829,Lapsing
+C03830,Bargain hunters
+C03831,Occasional premium
+C03832,Occasional premium
+C03833,Occasional premium
+C03834,Occasional premium
+C03835,Bargain hunters
+C03836,Lapsing
+C03837,Lapsing
+C03838,Occasional premium
+C03839,Occasional premium
+C03840,Lapsing
+C03841,Bargain hunters
+C03842,Loyal high-value
+C03843,Lapsing
+C03844,Lapsing
+C03845,Lapsing
+C03846,Loyal high-value
+C03847,Lapsing
+C03848,Lapsing
+C03849,Bargain hunters
+C03850,Bargain hunters
+C03851,Bargain hunters
+C03852,Occasional premium
+C03853,Lapsing
+C03854,Occasional premium
+C03855,Occasional premium
+C03856,Bargain hunters
+C03857,Bargain hunters
+C03858,Lapsing
+C03859,Occasional premium
+C03860,Bargain hunters
+C03861,Bargain hunters
+C03862,Lapsing
+C03863,Occasional premium
+C03864,Loyal high-value
+C03865,Lapsing
+C03866,Lapsing
+C03867,Occasional premium
+C03868,Occasional premium
+C03869,Loyal high-value
+C03870,Loyal high-value
+C03871,Lapsing
+C03872,Lapsing
+C03873,Lapsing
+C03874,Occasional premium
+C03875,Lapsing
+C03876,Bargain hunters
+C03877,Bargain hunters
+C03878,Bargain hunters
+C03879,Lapsing
+C03880,Loyal high-value
+C03881,Bargain hunters
+C03882,Occasional premium
+C03883,Loyal high-value
+C03884,Occasional premium
+C03885,Lapsing
+C03886,Bargain hunters
+C03887,Lapsing
+C03888,Bargain hunters
+C03889,Loyal high-value
+C03890,Loyal high-value
+C03891,Loyal high-value
+C03892,Loyal high-value
+C03893,Lapsing
+C03894,Lapsing
+C03895,Lapsing
+C03896,Lapsing
+C03897,Occasional premium
+C03898,Lapsing
+C03899,Lapsing
+C03900,Lapsing
+C03901,Lapsing
+C03902,Bargain hunters
+C03903,Lapsing
+C03904,Bargain hunters
+C03905,Bargain hunters
+C03906,Loyal high-value
+C03907,Lapsing
+C03908,Loyal high-value
+C03909,Occasional premium
+C03910,Occasional premium
+C03911,Lapsing
+C03912,Occasional premium
+C03913,Bargain hunters
+C03914,Lapsing
+C03915,Bargain hunters
+C03916,Bargain hunters
+C03917,Occasional premium
+C03918,Loyal high-value
+C03919,Bargain hunters
+C03920,Lapsing
+C03921,Bargain hunters
+C03922,Occasional premium
+C03923,Lapsing
+C03924,Bargain hunters
+C03925,Loyal high-value
+C03926,Lapsing
+C03927,Occasional premium
+C03928,Lapsing
+C03929,Loyal high-value
+C03930,Lapsing
+C03931,Lapsing
+C03932,Bargain hunters
+C03933,Occasional premium
+C03934,Lapsing
+C03935,Lapsing
+C03936,Bulk buyer
+C03937,Lapsing
+C03938,Loyal high-value
+C03939,Occasional premium
+C03940,Loyal high-value
+C03941,Lapsing
+C03942,Bargain hunters
+C03943,Lapsing
+C03944,Occasional premium
+C03945,Lapsing
+C03946,Bargain hunters
+C03947,Bargain hunters
+C03948,Occasional premium
+C03949,Loyal high-value
+C03950,Bargain hunters
+C03951,Lapsing
+C03952,Loyal high-value
+C03953,Lapsing
+C03954,Occasional premium
+C03955,Loyal high-value
+C03956,Bargain hunters
+C03957,Bargain hunters
+C03958,Loyal high-value
+C03959,Bargain hunters
+C03960,Occasional premium
+C03961,Lapsing
+C03962,Loyal high-value
+C03963,Lapsing
+C03964,Occasional premium
+C03965,Bargain hunters
+C03966,Occasional premium
+C03967,Lapsing
+C03968,Lapsing
+C03969,Occasional premium
+C03970,Lapsing
+C03971,Loyal high-value
+C03972,Loyal high-value
+C03973,Lapsing
+C03974,Lapsing
+C03975,Bargain hunters
+C03976,Bargain hunters
+C03977,Bargain hunters
+C03978,Lapsing
+C03979,Loyal high-value
+C03980,Occasional premium
+C03981,Lapsing
+C03982,Lapsing
+C03983,Bargain hunters
+C03984,Loyal high-value
+C03985,Lapsing
+C03986,Lapsing
+C03987,Bargain hunters
+C03988,Bargain hunters
+C03989,Occasional premium
+C03990,Loyal high-value
+C03991,Bargain hunters
+C03992,Lapsing
+C03993,Lapsing
+C03994,Bargain hunters
+C03995,Lapsing
+C03996,Loyal high-value
+C03997,Bargain hunters
+C03998,Lapsing
+C03999,Bargain hunters
+C04000,Bargain hunters
+C04001,Loyal high-value
+C04002,Bargain hunters
+C04003,Bargain hunters
+C04004,Bargain hunters
+C04005,Loyal high-value
+C04006,Lapsing
+C04007,Loyal high-value
+C04008,Loyal high-value
+C04009,Loyal high-value
+C04010,Lapsing
+C04011,Occasional premium
+C04012,Lapsing
+C04013,Loyal high-value
+C04014,Loyal high-value
+C04015,Loyal high-value
+C04016,Occasional premium
+C04017,Bargain hunters
+C04018,Lapsing
+C04019,Occasional premium
+C04020,Occasional premium
+C04021,Lapsing
+C04022,Loyal high-value
+C04023,Occasional premium
+C04024,Loyal high-value
+C04025,Lapsing
+C04026,Lapsing
+C04027,Lapsing
+C04028,Loyal high-value
+C04029,Occasional premium
+C04030,Occasional premium
+C04031,Lapsing
+C04032,Lapsing
+C04033,Bargain hunters
+C04034,Loyal high-value
+C04035,Loyal high-value
+C04036,Bargain hunters
+C04037,Lapsing
+C04038,Lapsing
+C04039,Bargain hunters
+C04040,Loyal high-value
+C04041,Bargain hunters
+C04042,Bargain hunters
+C04043,Bargain hunters
+C04044,Bargain hunters
+C04045,Bargain hunters
+C04046,Bargain hunters
+C04047,Lapsing
+C04048,Bargain hunters
+C04049,Lapsing
+C04050,Occasional premium
+C04051,Loyal high-value
+C04052,Bargain hunters
+C04053,Occasional premium
+C04054,Lapsing
+C04055,Lapsing
+C04056,Lapsing
+C04057,Lapsing
+C04058,Bargain hunters
+C04059,Occasional premium
+C04060,Lapsing
+C04061,Bargain hunters
+C04062,Occasional premium
+C04063,Bargain hunters
+C04064,Bargain hunters
+C04065,Occasional premium
+C04066,Occasional premium
+C04067,Loyal high-value
+C04068,Bargain hunters
+C04069,Loyal high-value
+C04070,Loyal high-value
+C04071,Lapsing
+C04072,Occasional premium
+C04073,Occasional premium
+C04074,Loyal high-value
+C04075,Occasional premium
+C04076,Occasional premium
+C04077,Lapsing
+C04078,Lapsing
+C04079,Lapsing
+C04080,Bargain hunters
+C04081,Lapsing
+C04082,Lapsing
+C04083,Bargain hunters
+C04084,Loyal high-value
+C04085,Lapsing
+C04086,Bargain hunters
+C04087,Loyal high-value
+C04088,Occasional premium
+C04089,Lapsing
+C04090,Bargain hunters
+C04091,Lapsing
+C04092,Lapsing
+C04093,Lapsing
+C04094,Bargain hunters
+C04095,Lapsing
+C04096,Lapsing
+C04097,Lapsing
+C04098,Lapsing
+C04099,Bulk buyer
+C04100,Loyal high-value
+C04101,Lapsing
+C04102,Loyal high-value
+C04103,Occasional premium
+C04104,Lapsing
+C04105,Loyal high-value
+C04106,Lapsing
+C04107,Occasional premium
+C04108,Lapsing
+C04109,Occasional premium
+C04110,Occasional premium
+C04111,Lapsing
+C04112,Lapsing
+C04113,Occasional premium
+C04114,Lapsing
+C04115,Lapsing
+C04116,Occasional premium
+C04117,Occasional premium
+C04118,Occasional premium
+C04119,Occasional premium
+C04120,Loyal high-value
+C04121,Lapsing
+C04122,Bargain hunters
+C04123,Bargain hunters
+C04124,Bargain hunters
+C04125,Loyal high-value
+C04126,Loyal high-value
+C04127,Lapsing
+C04128,Bargain hunters
+C04129,Occasional premium
+C04130,Lapsing
+C04131,Bargain hunters
+C04132,Loyal high-value
+C04133,Occasional premium
+C04134,Bargain hunters
+C04135,Bargain hunters
+C04136,Loyal high-value
+C04137,Lapsing
+C04138,Occasional premium
+C04139,Bargain hunters
+C04140,Lapsing
+C04141,Lapsing
+C04142,Loyal high-value
+C04143,Loyal high-value
+C04144,Occasional premium
+C04145,Bargain hunters
+C04146,Bargain hunters
+C04147,Bargain hunters
+C04148,Bargain hunters
+C04149,Bargain hunters
+C04150,Occasional premium
+C04151,Lapsing
+C04152,Loyal high-value
+C04153,Bargain hunters
+C04154,Lapsing
+C04155,Bargain hunters
+C04156,Occasional premium
+C04157,Occasional premium
+C04158,Bargain hunters
+C04159,Loyal high-value
+C04160,Lapsing
+C04161,Lapsing
+C04162,Loyal high-value
+C04163,Loyal high-value
+C04164,Occasional premium
+C04165,Loyal high-value
+C04166,Loyal high-value
+C04167,Bargain hunters
+C04168,Loyal high-value
+C04169,Loyal high-value
+C04170,Bargain hunters
+C04171,Lapsing
+C04172,Lapsing
+C04173,Lapsing
+C04174,Lapsing
+C04175,Occasional premium
+C04176,Lapsing
+C04177,Loyal high-value
+C04178,Bargain hunters
+C04179,Bargain hunters
+C04180,Occasional premium
+C04181,Occasional premium
+C04182,Lapsing
+C04183,Lapsing
+C04184,Occasional premium
+C04185,Loyal high-value
+C04186,Lapsing
+C04187,Occasional premium
+C04188,Loyal high-value
+C04189,Bargain hunters
+C04190,Occasional premium
+C04191,Bargain hunters
+C04192,Bargain hunters
+C04193,Loyal high-value
+C04194,Occasional premium
+C04195,Occasional premium
+C04196,Lapsing
+C04197,Occasional premium
+C04198,Bargain hunters
+C04199,Loyal high-value
+C04200,Lapsing
+C04201,Lapsing
+C04202,Lapsing
+C04203,Bargain hunters
+C04204,Bargain hunters
+C04205,Bargain hunters
+C04206,Bargain hunters
+C04207,Loyal high-value
+C04208,Bargain hunters
+C04209,Lapsing
+C04210,Occasional premium
+C04211,Lapsing
+C04212,Bargain hunters
+C04213,Lapsing
+C04214,Bargain hunters
+C04215,Loyal high-value
+C04216,Bargain hunters
+C04217,Lapsing
+C04218,Lapsing
+C04219,Lapsing
+C04220,Lapsing
+C04221,Occasional premium
+C04222,Bargain hunters
+C04223,Lapsing
+C04224,Occasional premium
+C04225,Bargain hunters
+C04226,Lapsing
+C04227,Loyal high-value
+C04228,Lapsing
+C04229,Lapsing
+C04230,Lapsing
+C04231,Lapsing
+C04232,Occasional premium
+C04233,Bargain hunters
+C04234,Occasional premium
+C04235,Bargain hunters
+C04236,Lapsing
+C04237,Loyal high-value
+C04238,Occasional premium
+C04239,Lapsing
+C04240,Occasional premium
+C04241,Loyal high-value
+C04242,Occasional premium
+C04243,Bargain hunters
+C04244,Lapsing
+C04245,Lapsing
+C04246,Bargain hunters
+C04247,Bargain hunters
+C04248,Bargain hunters
+C04249,Occasional premium
+C04250,Lapsing
+C04251,Bargain hunters
+C04252,Bargain hunters
+C04253,Lapsing
+C04254,Occasional premium
+C04255,Lapsing
+C04256,Loyal high-value
+C04257,Loyal high-value
+C04258,Bargain hunters
+C04259,Bargain hunters
+C04260,Bargain hunters
+C04261,Lapsing
+C04262,Occasional premium
+C04263,Lapsing
+C04264,Bargain hunters
+C04265,Occasional premium
+C04266,Occasional premium
+C04267,Lapsing
+C04268,Bargain hunters
+C04269,Loyal high-value
+C04270,Bargain hunters
+C04271,Loyal high-value
+C04272,Bargain hunters
+C04273,Loyal high-value
+C04274,Lapsing
+C04275,Bargain hunters
+C04276,Occasional premium
+C04277,Lapsing
+C04278,Occasional premium
+C04279,Bargain hunters
+C04280,Lapsing
+C04281,Lapsing
+C04282,Bargain hunters
+C04283,Loyal high-value
+C04284,Lapsing
+C04285,Lapsing
+C04286,Occasional premium
+C04287,Lapsing
+C04288,Bargain hunters
+C04289,Lapsing
+C04290,Occasional premium
+C04291,Loyal high-value
+C04292,Occasional premium
+C04293,Loyal high-value
+C04294,Occasional premium
+C04295,Bargain hunters
+C04296,Bargain hunters
+C04297,Bargain hunters
+C04298,Bargain hunters
+C04299,Occasional premium
+C04300,Lapsing
+C04301,Loyal high-value
+C04302,Bargain hunters
+C04303,Bargain hunters
+C04304,Lapsing
+C04305,Lapsing
+C04306,Occasional premium
+C04307,Lapsing
+C04308,Lapsing
+C04309,Bargain hunters
+C04310,Lapsing
+C04311,Occasional premium
+C04312,Loyal high-value
+C04313,Occasional premium
+C04314,Lapsing
+C04315,Lapsing
+C04316,Bargain hunters
+C04317,Bargain hunters
+C04318,Lapsing
+C04319,Loyal high-value
+C04320,Lapsing
+C04321,Lapsing
+C04322,Bargain hunters
+C04323,Occasional premium
+C04324,Lapsing
+C04325,Lapsing
+C04326,Bargain hunters
+C04327,Occasional premium
+C04328,Bargain hunters
+C04329,Loyal high-value
+C04330,Lapsing
+C04331,Occasional premium
+C04332,Loyal high-value
+C04333,Lapsing
+C04334,Lapsing
+C04335,Bargain hunters
+C04336,Loyal high-value
+C04337,Lapsing
+C04338,Bargain hunters
+C04339,Lapsing
+C04340,Bargain hunters
+C04341,Loyal high-value
+C04342,Lapsing
+C04343,Bargain hunters
+C04344,Bargain hunters
+C04345,Loyal high-value
+C04346,Lapsing
+C04347,Bargain hunters
+C04348,Loyal high-value
+C04349,Occasional premium
+C04350,Lapsing
+C04351,Lapsing
+C04352,Loyal high-value
+C04353,Bargain hunters
+C04354,Loyal high-value
+C04355,Lapsing
+C04356,Bargain hunters
+C04357,Bargain hunters
+C04358,Bargain hunters
+C04359,Lapsing
+C04360,Loyal high-value
+C04361,Occasional premium
+C04362,Occasional premium
+C04363,Bargain hunters
+C04364,Bargain hunters
+C04365,Lapsing
+C04366,Bargain hunters
+C04367,Loyal high-value
+C04368,Lapsing
+C04369,Lapsing
+C04370,Loyal high-value
+C04371,Loyal high-value
+C04372,Lapsing
+C04373,Occasional premium
+C04374,Loyal high-value
+C04375,Occasional premium
+C04376,Lapsing
+C04377,Occasional premium
+C04378,Bargain hunters
+C04379,Bargain hunters
+C04380,Bargain hunters
+C04381,Lapsing
+C04382,Lapsing
+C04383,Lapsing
+C04384,Occasional premium
+C04385,Bargain hunters
+C04386,Bargain hunters
+C04387,Occasional premium
+C04388,Bargain hunters
+C04389,Lapsing
+C04390,Loyal high-value
+C04391,Occasional premium
+C04392,Occasional premium
+C04393,Lapsing
+C04394,Occasional premium
+C04395,Lapsing
+C04396,Bargain hunters
+C04397,Loyal high-value
+C04398,Loyal high-value
+C04399,Lapsing
+C04400,Bargain hunters
+C04401,Lapsing
+C04402,Loyal high-value
+C04403,Occasional premium
+C04404,Loyal high-value
+C04405,Lapsing
+C04406,Loyal high-value
+C04407,Bargain hunters
+C04408,Lapsing
+C04409,Lapsing
+C04410,Lapsing
+C04411,Bargain hunters
+C04412,Lapsing
+C04413,Lapsing
+C04414,Lapsing
+C04415,Occasional premium
+C04416,Occasional premium
+C04417,Loyal high-value
+C04418,Bulk buyer
+C04419,Occasional premium
+C04420,Occasional premium
+C04421,Bargain hunters
+C04422,Occasional premium
+C04423,Lapsing
+C04424,Lapsing
+C04425,Lapsing
+C04426,Lapsing
+C04427,Lapsing
+C04428,Lapsing
+C04429,Occasional premium
+C04430,Lapsing
+C04431,Bargain hunters
+C04432,Loyal high-value
+C04433,Occasional premium
+C04434,Loyal high-value
+C04435,Lapsing
+C04436,Bargain hunters
+C04437,Occasional premium
+C04438,Bargain hunters
+C04439,Bargain hunters
+C04440,Occasional premium
+C04441,Bargain hunters
+C04442,Lapsing
+C04443,Occasional premium
+C04444,Bargain hunters
+C04445,Occasional premium
+C04446,Lapsing
+C04447,Bargain hunters
+C04448,Occasional premium
+C04449,Lapsing
+C04450,Lapsing
+C04451,Lapsing
+C04452,Occasional premium
+C04453,Loyal high-value
+C04454,Bargain hunters
+C04455,Lapsing
+C04456,Bargain hunters
+C04457,Bargain hunters
+C04458,Bargain hunters
+C04459,Lapsing
+C04460,Occasional premium
+C04461,Lapsing
+C04462,Bargain hunters
+C04463,Bargain hunters
+C04464,Loyal high-value
+C04465,Loyal high-value
+C04466,Bargain hunters
+C04467,Bargain hunters
+C04468,Occasional premium
+C04469,Bargain hunters
+C04470,Loyal high-value
+C04471,Lapsing
+C04472,Lapsing
+C04473,Loyal high-value
+C04474,Bargain hunters
+C04475,Occasional premium
+C04476,Loyal high-value
+C04477,Bargain hunters
+C04478,Occasional premium
+C04479,Loyal high-value
+C04480,Loyal high-value
+C04481,Loyal high-value
+C04482,Occasional premium
+C04483,Occasional premium
+C04484,Bargain hunters
+C04485,Bargain hunters
+C04486,Lapsing
+C04487,Occasional premium
+C04488,Lapsing
+C04489,Occasional premium
+C04490,Bargain hunters
+C04491,Lapsing
+C04492,Occasional premium
+C04493,Bargain hunters
+C04494,Lapsing
+C04495,Loyal high-value
+C04496,Lapsing
+C04497,Occasional premium
+C04498,Lapsing
+C04499,Bargain hunters
+C04500,Bargain hunters
+C04501,Loyal high-value
+C04502,Bargain hunters
+C04503,Lapsing
+C04504,Loyal high-value
+C04505,Bargain hunters
+C04506,Bargain hunters
+C04507,Bargain hunters
+C04508,Occasional premium
+C04509,Lapsing
+C04510,Lapsing
+C04511,Bargain hunters
+C04512,Loyal high-value
+C04513,Lapsing
+C04514,Bargain hunters
+C04515,Lapsing
+C04516,Lapsing
+C04517,Loyal high-value
+C04518,Bargain hunters
+C04519,Occasional premium
+C04520,Lapsing
+C04521,Occasional premium
+C04522,Loyal high-value
+C04523,Occasional premium
+C04524,Occasional premium
+C04525,Occasional premium
+C04526,Lapsing
+C04527,Occasional premium
+C04528,Lapsing
+C04529,Lapsing
+C04530,Lapsing
+C04531,Bargain hunters
+C04532,Bargain hunters
+C04533,Lapsing
+C04534,Bargain hunters
+C04535,Lapsing
+C04536,Bargain hunters
+C04537,Bargain hunters
+C04538,Bargain hunters
+C04539,Bargain hunters
+C04540,Bargain hunters
+C04541,Bargain hunters
+C04542,Occasional premium
+C04543,Occasional premium
+C04544,Lapsing
+C04545,Lapsing
+C04546,Bargain hunters
+C04547,Occasional premium
+C04548,Lapsing
+C04549,Bargain hunters
+C04550,Occasional premium
+C04551,Occasional premium
+C04552,Loyal high-value
+C04553,Bargain hunters
+C04554,Occasional premium
+C04555,Bargain hunters
+C04556,Loyal high-value
+C04557,Lapsing
+C04558,Lapsing
+C04559,Occasional premium
+C04560,Bargain hunters
+C04561,Occasional premium
+C04562,Bargain hunters
+C04563,Occasional premium
+C04564,Loyal high-value
+C04565,Lapsing
+C04566,Lapsing
+C04567,Bargain hunters
+C04568,Bargain hunters
+C04569,Lapsing
+C04570,Loyal high-value
+C04571,Occasional premium
+C04572,Bargain hunters
+C04573,Bargain hunters
+C04574,Loyal high-value
+C04575,Bargain hunters
+C04576,Bargain hunters
+C04577,Loyal high-value
+C04578,Occasional premium
+C04579,Bargain hunters
+C04580,Occasional premium
+C04581,Bargain hunters
+C04582,Loyal high-value
+C04583,Lapsing
+C04584,Lapsing
+C04585,Lapsing
+C04586,Lapsing
+C04587,Loyal high-value
+C04588,Lapsing
+C04589,Bargain hunters
+C04590,Lapsing
+C04591,Loyal high-value
+C04592,Occasional premium
+C04593,Loyal high-value
+C04594,Lapsing
+C04595,Bargain hunters
+C04596,Occasional premium
+C04597,Bargain hunters
+C04598,Bargain hunters
+C04599,Occasional premium
+C04600,Lapsing
+C04601,Occasional premium
+C04602,Bargain hunters
+C04603,Bargain hunters
+C04604,Bulk buyer
+C04605,Lapsing
+C04606,Lapsing
+C04607,Loyal high-value
+C04608,Loyal high-value
+C04609,Lapsing
+C04610,Loyal high-value
+C04611,Lapsing
+C04612,Occasional premium
+C04613,Occasional premium
+C04614,Loyal high-value
+C04615,Loyal high-value
+C04616,Lapsing
+C04617,Bargain hunters
+C04618,Occasional premium
+C04619,Bargain hunters
+C04620,Bargain hunters
+C04621,Loyal high-value
+C04622,Bargain hunters
+C04623,Lapsing
+C04624,Loyal high-value
+C04625,Bargain hunters
+C04626,Lapsing
+C04627,Bargain hunters
+C04628,Bargain hunters
+C04629,Occasional premium
+C04630,Lapsing
+C04631,Occasional premium
+C04632,Loyal high-value
+C04633,Loyal high-value
+C04634,Bargain hunters
+C04635,Lapsing
+C04636,Loyal high-value
+C04637,Loyal high-value
+C04638,Loyal high-value
+C04639,Bargain hunters
+C04640,Lapsing
+C04641,Lapsing
+C04642,Lapsing
+C04643,Bargain hunters
+C04644,Lapsing
+C04645,Lapsing
+C04646,Occasional premium
+C04647,Bargain hunters
+C04648,Lapsing
+C04649,Occasional premium
+C04650,Bargain hunters
+C04651,Lapsing
+C04652,Loyal high-value
+C04653,Occasional premium
+C04654,Loyal high-value
+C04655,Occasional premium
+C04656,Bargain hunters
+C04657,Lapsing
+C04658,Bargain hunters
+C04659,Lapsing
+C04660,Lapsing
+C04661,Bargain hunters
+C04662,Lapsing
+C04663,Occasional premium
+C04664,Lapsing
+C04665,Bargain hunters
+C04666,Bargain hunters
+C04667,Lapsing
+C04668,Occasional premium
+C04669,Loyal high-value
+C04670,Lapsing
+C04671,Loyal high-value
+C04672,Bargain hunters
+C04673,Occasional premium
+C04674,Lapsing
+C04675,Loyal high-value
+C04676,Lapsing
+C04677,Lapsing
+C04678,Lapsing
+C04679,Loyal high-value
+C04680,Lapsing
+C04681,Bargain hunters
+C04682,Lapsing
+C04683,Loyal high-value
+C04684,Loyal high-value
+C04685,Occasional premium
+C04686,Lapsing
+C04687,Lapsing
+C04688,Lapsing
+C04689,Occasional premium
+C04690,Bargain hunters
+C04691,Bargain hunters
+C04692,Occasional premium
+C04693,Bargain hunters
+C04694,Bargain hunters
+C04695,Occasional premium
+C04696,Bargain hunters
+C04697,Bargain hunters
+C04698,Bargain hunters
+C04699,Bargain hunters
+C04700,Bargain hunters
+C04701,Occasional premium
+C04702,Bargain hunters
+C04703,Lapsing
+C04704,Loyal high-value
+C04705,Bargain hunters
+C04706,Bargain hunters
+C04707,Bargain hunters
+C04708,Bargain hunters
+C04709,Bargain hunters
+C04710,Bargain hunters
+C04711,Bargain hunters
+C04712,Lapsing
+C04713,Lapsing
+C04714,Lapsing
+C04715,Lapsing
+C04716,Lapsing
+C04717,Bargain hunters
+C04718,Bargain hunters
+C04719,Bargain hunters
+C04720,Lapsing
+C04721,Lapsing
+C04722,Occasional premium
+C04723,Lapsing
+C04724,Lapsing
+C04725,Lapsing
+C04726,Bargain hunters
+C04727,Bargain hunters
+C04728,Occasional premium
+C04729,Bargain hunters
+C04730,Bargain hunters
+C04731,Occasional premium
+C04732,Occasional premium
+C04733,Bargain hunters
+C04734,Loyal high-value
+C04735,Loyal high-value
+C04736,Lapsing
+C04737,Lapsing
+C04738,Lapsing
+C04739,Lapsing
+C04740,Bargain hunters
+C04741,Occasional premium
+C04742,Lapsing
+C04743,Bargain hunters
+C04744,Loyal high-value
+C04745,Loyal high-value
+C04746,Bargain hunters
+C04747,Lapsing
+C04748,Occasional premium
+C04749,Loyal high-value
+C04750,Bargain hunters
+C04751,Bulk buyer
+C04752,Lapsing
+C04753,Bargain hunters
+C04754,Bargain hunters
+C04755,Lapsing
+C04756,Occasional premium
+C04757,Loyal high-value
+C04758,Occasional premium
+C04759,Bargain hunters
+C04760,Bargain hunters
+C04761,Occasional premium
+C04762,Bargain hunters
+C04763,Loyal high-value
+C04764,Lapsing
+C04765,Bargain hunters
+C04766,Lapsing
+C04767,Lapsing
+C04768,Lapsing
+C04769,Bargain hunters
+C04770,Lapsing
+C04771,Loyal high-value
+C04772,Lapsing
+C04773,Lapsing
+C04774,Lapsing
+C04775,Loyal high-value
+C04776,Loyal high-value
+C04777,Loyal high-value
+C04778,Lapsing
+C04779,Bargain hunters
+C04780,Lapsing
+C04781,Bargain hunters
+C04782,Lapsing
+C04783,Occasional premium
+C04784,Bargain hunters
+C04785,Occasional premium
+C04786,Occasional premium
+C04787,Lapsing
+C04788,Occasional premium
+C04789,Lapsing
+C04790,Lapsing
+C04791,Loyal high-value
+C04792,Loyal high-value
+C04793,Lapsing
+C04794,Lapsing
+C04795,Bargain hunters
+C04796,Bargain hunters
+C04797,Lapsing
+C04798,Bargain hunters
+C04799,Bargain hunters
+C04800,Bargain hunters
+C04801,Lapsing
+C04802,Loyal high-value
+C04803,Bargain hunters
+C04804,Lapsing
+C04805,Bargain hunters
+C04806,Lapsing
+C04807,Loyal high-value
+C04808,Loyal high-value
+C04809,Loyal high-value
+C04810,Loyal high-value
+C04811,Occasional premium
+C04812,Lapsing
+C04813,Lapsing
+C04814,Occasional premium
+C04815,Lapsing
+C04816,Lapsing
+C04817,Loyal high-value
+C04818,Lapsing
+C04819,Lapsing
+C04820,Occasional premium
+C04821,Loyal high-value
+C04822,Lapsing
+C04823,Loyal high-value
+C04824,Occasional premium
+C04825,Bargain hunters
+C04826,Occasional premium
+C04827,Bargain hunters
+C04828,Loyal high-value
+C04829,Lapsing
+C04830,Lapsing
+C04831,Loyal high-value
+C04832,Bargain hunters
+C04833,Lapsing
+C04834,Bargain hunters
+C04835,Lapsing
+C04836,Lapsing
+C04837,Occasional premium
+C04838,Lapsing
+C04839,Lapsing
+C04840,Lapsing
+C04841,Occasional premium
+C04842,Bargain hunters
+C04843,Lapsing
+C04844,Loyal high-value
+C04845,Lapsing
+C04846,Loyal high-value
+C04847,Loyal high-value
+C04848,Lapsing
+C04849,Lapsing
+C04850,Bargain hunters
+C04851,Bargain hunters
+C04852,Loyal high-value
+C04853,Lapsing
+C04854,Loyal high-value
+C04855,Occasional premium
+C04856,Lapsing
+C04857,Bargain hunters
+C04858,Occasional premium
+C04859,Bargain hunters
+C04860,Occasional premium
+C04861,Lapsing
+C04862,Bargain hunters
+C04863,Lapsing
+C04864,Loyal high-value
+C04865,Loyal high-value
+C04866,Occasional premium
+C04867,Loyal high-value
+C04868,Occasional premium
+C04869,Lapsing
+C04870,Occasional premium
+C04871,Lapsing
+C04872,Lapsing
+C04873,Occasional premium
+C04874,Bargain hunters
+C04875,Lapsing
+C04876,Occasional premium
+C04877,Lapsing
+C04878,Bargain hunters
+C04879,Bargain hunters
+C04880,Bargain hunters
+C04881,Bargain hunters
+C04882,Loyal high-value
+C04883,Bargain hunters
+C04884,Lapsing
+C04885,Lapsing
+C04886,Lapsing
+C04887,Bargain hunters
+C04888,Lapsing
+C04889,Occasional premium
+C04890,Loyal high-value
+C04891,Bargain hunters
+C04892,Bargain hunters
+C04893,Occasional premium
+C04894,Occasional premium
+C04895,Loyal high-value
+C04896,Lapsing
+C04897,Loyal high-value
+C04898,Bargain hunters
+C04899,Occasional premium
+C04900,Lapsing
+C04901,Bargain hunters
+C04902,Occasional premium
+C04903,Lapsing
+C04904,Bargain hunters
+C04905,Loyal high-value
+C04906,Loyal high-value
+C04907,Bargain hunters
+C04908,Lapsing
+C04909,Occasional premium
+C04910,Bargain hunters
+C04911,Loyal high-value
+C04912,Occasional premium
+C04913,Occasional premium
+C04914,Loyal high-value
+C04915,Bargain hunters
+C04916,Bargain hunters
+C04917,Bargain hunters
+C04918,Occasional premium
+C04919,Bargain hunters
+C04920,Occasional premium
+C04921,Bargain hunters
+C04922,Bargain hunters
+C04923,Occasional premium
+C04924,Loyal high-value
+C04925,Occasional premium
+C04926,Bargain hunters
+C04927,Lapsing
+C04928,Lapsing
+C04929,Occasional premium
+C04930,Bargain hunters
+C04931,Bargain hunters
+C04932,Lapsing
+C04933,Lapsing
+C04934,Loyal high-value
+C04935,Lapsing
+C04936,Bargain hunters
+C04937,Lapsing
+C04938,Bargain hunters
+C04939,Bargain hunters
+C04940,Bargain hunters
+C04941,Occasional premium
+C04942,Bargain hunters
+C04943,Occasional premium
+C04944,Lapsing
+C04945,Bargain hunters
+C04946,Occasional premium
+C04947,Bargain hunters
+C04948,Occasional premium
+C04949,Lapsing
+C04950,Lapsing
+C04951,Lapsing
+C04952,Occasional premium
+C04953,Loyal high-value
+C04954,Lapsing
+C04955,Bargain hunters
+C04956,Bargain hunters
+C04957,Bargain hunters
+C04958,Bargain hunters
+C04959,Lapsing
+C04960,Bargain hunters
+C04961,Loyal high-value
+C04962,Bargain hunters
+C04963,Lapsing
+C04964,Bargain hunters
+C04965,Occasional premium
+C04966,Bargain hunters
+C04967,Bargain hunters
+C04968,Bargain hunters
+C04969,Loyal high-value
+C04970,Bargain hunters
+C04971,Bargain hunters
+C04972,Occasional premium
+C04973,Lapsing
+C04974,Bargain hunters
+C04975,Occasional premium
+C04976,Loyal high-value
+C04977,Lapsing
+C04978,Bargain hunters
+C04979,Lapsing
+C04980,Loyal high-value
+C04981,Bargain hunters
+C04982,Lapsing
+C04983,Bargain hunters
+C04984,Lapsing
+C04985,Lapsing
+C04986,Loyal high-value
+C04987,Lapsing
+C04988,Lapsing
+C04989,Loyal high-value
+C04990,Lapsing
+C04991,Occasional premium
+C04992,Occasional premium
+C04993,Bargain hunters
+C04994,Lapsing
+C04995,Bargain hunters
+C04996,Occasional premium
+C04997,Lapsing
+C04998,Loyal high-value
+C04999,Lapsing
+C05000,Lapsing
+C05001,Occasional premium
+C05002,Bargain hunters
+C05003,Lapsing
+C05004,Bargain hunters
+C05005,Bargain hunters
+C05006,Loyal high-value
+C05007,Bargain hunters
+C05008,Occasional premium
+C05009,Bargain hunters
+C05010,Lapsing
+C05011,Loyal high-value
+C05012,Loyal high-value
+C05013,Bargain hunters
+C05014,Bargain hunters
+C05015,Occasional premium
+C05016,Bargain hunters
+C05017,Loyal high-value
+C05018,Bargain hunters
+C05019,Lapsing
+C05020,Lapsing
+C05021,Loyal high-value
+C05022,Loyal high-value
+C05023,Lapsing
+C05024,Bargain hunters
+C05025,Occasional premium
+C05026,Loyal high-value
+C05027,Loyal high-value
+C05028,Occasional premium
+C05029,Lapsing
+C05030,Occasional premium
+C05031,Bargain hunters
+C05032,Loyal high-value
+C05033,Loyal high-value
+C05034,Loyal high-value
+C05035,Lapsing
+C05036,Lapsing
+C05037,Lapsing
+C05038,Occasional premium
+C05039,Lapsing
+C05040,Lapsing
+C05041,Bargain hunters
+C05042,Loyal high-value
+C05043,Bargain hunters
+C05044,Bargain hunters
+C05045,Lapsing
+C05046,Lapsing
+C05047,Bargain hunters
+C05048,Lapsing
+C05049,Lapsing
+C05050,Loyal high-value
+C05051,Loyal high-value
+C05052,Bargain hunters
+C05053,Occasional premium
+C05054,Occasional premium
+C05055,Lapsing
+C05056,Lapsing
+C05057,Bargain hunters
+C05058,Occasional premium
+C05059,Lapsing
+C05060,Loyal high-value
+C05061,Lapsing
+C05062,Bargain hunters
+C05063,Bargain hunters
+C05064,Lapsing
+C05065,Bargain hunters
+C05066,Lapsing
+C05067,Bargain hunters
+C05068,Loyal high-value
+C05069,Loyal high-value
+C05070,Bargain hunters
+C05071,Bargain hunters
+C05072,Loyal high-value
+C05073,Loyal high-value
+C05074,Lapsing
+C05075,Lapsing
+C05076,Lapsing
+C05077,Lapsing
+C05078,Bargain hunters
+C05079,Lapsing
+C05080,Bargain hunters
+C05081,Loyal high-value
+C05082,Occasional premium
+C05083,Bargain hunters
+C05084,Bargain hunters
+C05085,Occasional premium
+C05086,Lapsing
+C05087,Bargain hunters
+C05088,Lapsing
+C05089,Bargain hunters
+C05090,Lapsing
+C05091,Loyal high-value
+C05092,Occasional premium
+C05093,Loyal high-value
+C05094,Loyal high-value
+C05095,Occasional premium
+C05096,Bargain hunters
+C05097,Lapsing
+C05098,Bargain hunters
+C05099,Bargain hunters
+C05100,Loyal high-value
+C05101,Bargain hunters
+C05102,Lapsing
+C05103,Bargain hunters
+C05104,Bargain hunters
+C05105,Bargain hunters
+C05106,Loyal high-value
+C05107,Bargain hunters
+C05108,Occasional premium
+C05109,Loyal high-value
+C05110,Loyal high-value
+C05111,Bargain hunters
+C05112,Bargain hunters
+C05113,Occasional premium
+C05114,Lapsing
+C05115,Bargain hunters
+C05116,Occasional premium
+C05117,Bargain hunters
+C05118,Bargain hunters
+C05119,Occasional premium
+C05120,Lapsing
+C05121,Bargain hunters
+C05122,Occasional premium
+C05123,Bargain hunters
+C05124,Loyal high-value
+C05125,Lapsing
+C05126,Loyal high-value
+C05127,Bargain hunters
+C05128,Occasional premium
+C05129,Occasional premium
+C05130,Loyal high-value
+C05131,Bargain hunters
+C05132,Occasional premium
+C05133,Loyal high-value
+C05134,Loyal high-value
+C05135,Loyal high-value
+C05136,Occasional premium
+C05137,Bargain hunters
+C05138,Lapsing
+C05139,Bargain hunters
+C05140,Lapsing
+C05141,Loyal high-value
+C05142,Loyal high-value
+C05143,Lapsing
+C05144,Loyal high-value
+C05145,Occasional premium
+C05146,Lapsing
+C05147,Occasional premium
+C05148,Occasional premium
+C05149,Occasional premium
+C05150,Lapsing
+C05151,Lapsing
+C05152,Lapsing
+C05153,Lapsing
+C05154,Bargain hunters
+C05155,Occasional premium
+C05156,Lapsing
+C05157,Loyal high-value
+C05158,Lapsing
+C05159,Bargain hunters
+C05160,Lapsing
+C05161,Occasional premium
+C05162,Occasional premium
+C05163,Loyal high-value
+C05164,Occasional premium
+C05165,Lapsing
+C05166,Occasional premium
+C05167,Lapsing
+C05168,Lapsing
+C05169,Bargain hunters
+C05170,Occasional premium
+C05171,Loyal high-value
+C05172,Loyal high-value
+C05173,Loyal high-value
+C05174,Bargain hunters
+C05175,Bargain hunters
+C05176,Lapsing
+C05177,Bargain hunters
+C05178,Lapsing
+C05179,Bargain hunters
+C05180,Bargain hunters
+C05181,Bargain hunters
+C05182,Lapsing
+C05183,Bargain hunters
+C05184,Bargain hunters
+C05185,Bargain hunters
+C05186,Lapsing
+C05187,Occasional premium
+C05188,Occasional premium
+C05189,Loyal high-value
+C05190,Loyal high-value
+C05191,Lapsing
+C05192,Bargain hunters
+C05193,Lapsing
+C05194,Lapsing
+C05195,Bargain hunters
+C05196,Bargain hunters
+C05197,Lapsing
+C05198,Lapsing
+C05199,Occasional premium
+C05200,Lapsing
+C05201,Bargain hunters
+C05202,Bargain hunters
+C05203,Bargain hunters
+C05204,Lapsing
+C05205,Lapsing
+C05206,Lapsing
+C05207,Loyal high-value
+C05208,Bargain hunters
+C05209,Lapsing
+C05210,Occasional premium
+C05211,Loyal high-value
+C05212,Lapsing
+C05213,Bargain hunters
+C05214,Lapsing
+C05215,Occasional premium
+C05216,Bargain hunters
+C05217,Occasional premium
+C05218,Occasional premium
+C05219,Lapsing
+C05220,Lapsing
+C05221,Bargain hunters
+C05222,Bargain hunters
+C05223,Bargain hunters
+C05224,Lapsing
+C05225,Bargain hunters
+C05226,Loyal high-value
+C05227,Bargain hunters
+C05228,Lapsing
+C05229,Lapsing
+C05230,Occasional premium
+C05231,Lapsing
+C05232,Loyal high-value
+C05233,Bargain hunters
+C05234,Lapsing
+C05235,Occasional premium
+C05236,Bargain hunters
+C05237,Lapsing
+C05238,Lapsing
+C05239,Occasional premium
+C05240,Occasional premium
+C05241,Bargain hunters
+C05242,Bargain hunters
+C05243,Loyal high-value
+C05244,Bargain hunters
+C05245,Loyal high-value
+C05246,Bargain hunters
+C05247,Occasional premium
+C05248,Bargain hunters
+C05249,Loyal high-value
+C05250,Lapsing
+C05251,Bargain hunters
+C05252,Bargain hunters
+C05253,Bargain hunters
+C05254,Lapsing
+C05255,Lapsing
+C05256,Bargain hunters
+C05257,Lapsing
+C05258,Bargain hunters
+C05259,Occasional premium
+C05260,Lapsing
+C05261,Lapsing
+C05262,Bargain hunters
+C05263,Bargain hunters
+C05264,Loyal high-value
+C05265,Occasional premium
+C05266,Loyal high-value
+C05267,Lapsing
+C05268,Lapsing
+C05269,Lapsing
+C05270,Bargain hunters
+C05271,Bargain hunters
+C05272,Occasional premium
+C05273,Loyal high-value
+C05274,Lapsing
+C05275,Bargain hunters
+C05276,Bargain hunters
+C05277,Lapsing
+C05278,Occasional premium
+C05279,Occasional premium
+C05280,Lapsing
+C05281,Bargain hunters
+C05282,Bargain hunters
+C05283,Lapsing
+C05284,Occasional premium
+C05285,Bargain hunters
+C05286,Loyal high-value
+C05287,Bargain hunters
+C05288,Occasional premium
+C05289,Bargain hunters
+C05290,Loyal high-value
+C05291,Occasional premium
+C05292,Loyal high-value
+C05293,Lapsing
+C05294,Loyal high-value
+C05295,Loyal high-value
+C05296,Bargain hunters
+C05297,Loyal high-value
+C05298,Lapsing
+C05299,Bargain hunters
+C05300,Bargain hunters
+C05301,Lapsing
+C05302,Lapsing
+C05303,Bargain hunters
+C05304,Occasional premium
+C05305,Bargain hunters
+C05306,Loyal high-value
+C05307,Bargain hunters
+C05308,Occasional premium
+C05309,Occasional premium
+C05310,Bargain hunters
+C05311,Lapsing
+C05312,Bargain hunters
+C05313,Occasional premium
+C05314,Lapsing
+C05315,Occasional premium
+C05316,Loyal high-value
+C05317,Bargain hunters
+C05318,Occasional premium
+C05319,Lapsing
+C05320,Lapsing
+C05321,Lapsing
+C05322,Loyal high-value
+C05323,Occasional premium
+C05324,Lapsing
+C05325,Bargain hunters
+C05326,Lapsing
+C05327,Bargain hunters
+C05328,Bargain hunters
+C05329,Lapsing
+C05330,Occasional premium
+C05331,Lapsing
+C05332,Lapsing
+C05333,Occasional premium
+C05334,Bargain hunters
+C05335,Occasional premium
+C05336,Lapsing
+C05337,Lapsing
+C05338,Loyal high-value
+C05339,Lapsing
+C05340,Loyal high-value
+C05341,Lapsing
+C05342,Lapsing
+C05343,Bargain hunters
+C05344,Bargain hunters
+C05345,Lapsing
+C05346,Occasional premium
+C05347,Lapsing
+C05348,Bargain hunters
+C05349,Lapsing
+C05350,Bargain hunters
+C05351,Lapsing
+C05352,Occasional premium
+C05353,Loyal high-value
+C05354,Lapsing
+C05355,Lapsing
+C05356,Lapsing
+C05357,Lapsing
+C05358,Lapsing
+C05359,Bargain hunters
+C05360,Occasional premium
+C05361,Lapsing
+C05362,Lapsing
+C05363,Lapsing
+C05364,Loyal high-value
+C05365,Occasional premium
+C05366,Lapsing
+C05367,Lapsing
+C05368,Lapsing
+C05369,Bargain hunters
+C05370,Bargain hunters
+C05371,Lapsing
+C05372,Bargain hunters
+C05373,Bargain hunters
+C05374,Loyal high-value
+C05375,Loyal high-value
+C05376,Bargain hunters
+C05377,Lapsing
+C05378,Occasional premium
+C05379,Bargain hunters
+C05380,Lapsing
+C05381,Lapsing
+C05382,Bargain hunters
+C05383,Occasional premium
+C05384,Lapsing
+C05385,Bargain hunters
+C05386,Lapsing
+C05387,Bargain hunters
+C05388,Bargain hunters
+C05389,Loyal high-value
+C05390,Loyal high-value
+C05391,Lapsing
+C05392,Loyal high-value
+C05393,Lapsing
+C05394,Bargain hunters
+C05395,Lapsing
+C05396,Bargain hunters
+C05397,Lapsing
+C05398,Lapsing
+C05399,Loyal high-value
+C05400,Loyal high-value
+C05401,Lapsing
+C05402,Lapsing
+C05403,Bargain hunters
+C05404,Loyal high-value
+C05405,Occasional premium
+C05406,Lapsing
+C05407,Occasional premium
+C05408,Loyal high-value
+C05409,Lapsing
+C05410,Bargain hunters
+C05411,Lapsing
+C05412,Lapsing
+C05413,Lapsing
+C05414,Occasional premium
+C05415,Loyal high-value
+C05416,Loyal high-value
+C05417,Lapsing
+C05418,Bargain hunters
+C05419,Occasional premium
+C05420,Lapsing
+C05421,Occasional premium
+C05422,Bargain hunters
+C05423,Bargain hunters
+C05424,Lapsing
+C05425,Occasional premium
+C05426,Bargain hunters
+C05427,Loyal high-value
+C05428,Occasional premium
+C05429,Loyal high-value
+C05430,Lapsing
+C05431,Occasional premium
+C05432,Occasional premium
+C05433,Loyal high-value
+C05434,Occasional premium
+C05435,Occasional premium
+C05436,Occasional premium
+C05437,Loyal high-value
+C05438,Lapsing
+C05439,Bargain hunters
+C05440,Occasional premium
+C05441,Loyal high-value
+C05442,Lapsing
+C05443,Bargain hunters
+C05444,Bargain hunters
+C05445,Loyal high-value
+C05446,Loyal high-value
+C05447,Lapsing
+C05448,Occasional premium
+C05449,Loyal high-value
+C05450,Lapsing
+C05451,Lapsing
+C05452,Occasional premium
+C05453,Occasional premium
+C05454,Occasional premium
+C05455,Lapsing
+C05456,Occasional premium
+C05457,Lapsing
+C05458,Bargain hunters
+C05459,Loyal high-value
+C05460,Lapsing
+C05461,Lapsing
+C05462,Occasional premium
+C05463,Bargain hunters
+C05464,Bargain hunters
+C05465,Occasional premium
+C05466,Lapsing
+C05467,Lapsing
+C05468,Bargain hunters
+C05469,Lapsing
+C05470,Loyal high-value
+C05471,Occasional premium
+C05472,Loyal high-value
+C05473,Lapsing
+C05474,Loyal high-value
+C05475,Lapsing
+C05476,Occasional premium
+C05477,Occasional premium
+C05478,Bargain hunters
+C05479,Lapsing
+C05480,Lapsing
+C05481,Loyal high-value
+C05482,Bargain hunters
+C05483,Occasional premium
+C05484,Bargain hunters
+C05485,Loyal high-value
+C05486,Lapsing
+C05487,Bargain hunters
+C05488,Lapsing
+C05489,Lapsing
+C05490,Bargain hunters
+C05491,Bargain hunters
+C05492,Occasional premium
+C05493,Lapsing
+C05494,Lapsing
+C05495,Bargain hunters
+C05496,Loyal high-value
+C05497,Bargain hunters
+C05498,Occasional premium
+C05499,Occasional premium
+C05500,Occasional premium
+C05501,Occasional premium
+C05502,Occasional premium
+C05503,Occasional premium
+C05504,Occasional premium
+C05505,Loyal high-value
+C05506,Bargain hunters
+C05507,Loyal high-value
+C05508,Occasional premium
+C05509,Occasional premium
+C05510,Occasional premium
+C05511,Bargain hunters
+C05512,Loyal high-value
+C05513,Lapsing
+C05514,Occasional premium
+C05515,Occasional premium
+C05516,Bargain hunters
+C05517,Loyal high-value
+C05518,Bargain hunters
+C05519,Bargain hunters
+C05520,Bargain hunters
+C05521,Occasional premium
+C05522,Lapsing
+C05523,Bargain hunters
+C05524,Occasional premium
+C05525,Bargain hunters
+C05526,Occasional premium
+C05527,Bargain hunters
+C05528,Bargain hunters
+C05529,Bargain hunters
+C05530,Lapsing
+C05531,Bargain hunters
+C05532,Bargain hunters
+C05533,Lapsing
+C05534,Bargain hunters
+C05535,Lapsing
+C05536,Lapsing
+C05537,Loyal high-value
+C05538,Occasional premium
+C05539,Occasional premium
+C05540,Loyal high-value
+C05541,Occasional premium
+C05542,Lapsing
+C05543,Lapsing
+C05544,Occasional premium
+C05545,Bargain hunters
+C05546,Occasional premium
+C05547,Lapsing
+C05548,Occasional premium
+C05549,Bargain hunters
+C05550,Lapsing
+C05551,Loyal high-value
+C05552,Loyal high-value
+C05553,Bargain hunters
+C05554,Loyal high-value
+C05555,Lapsing
+C05556,Lapsing
+C05557,Bargain hunters
+C05558,Lapsing
+C05559,Bargain hunters
+C05560,Bargain hunters
+C05561,Bargain hunters
+C05562,Loyal high-value
+C05563,Lapsing
+C05564,Loyal high-value
+C05565,Loyal high-value
+C05566,Lapsing
+C05567,Occasional premium
+C05568,Loyal high-value
+C05569,Loyal high-value
+C05570,Lapsing
+C05571,Lapsing
+C05572,Lapsing
+C05573,Bargain hunters
+C05574,Occasional premium
+C05575,Bargain hunters
+C05576,Bargain hunters
+C05577,Bargain hunters
+C05578,Bargain hunters
+C05579,Occasional premium
+C05580,Occasional premium
+C05581,Loyal high-value
+C05582,Loyal high-value
+C05583,Occasional premium
+C05584,Bargain hunters
+C05585,Lapsing
+C05586,Bargain hunters
+C05587,Lapsing
+C05588,Bargain hunters
+C05589,Loyal high-value
+C05590,Bargain hunters
+C05591,Lapsing
+C05592,Lapsing
+C05593,Occasional premium
+C05594,Bargain hunters
+C05595,Bargain hunters
+C05596,Bargain hunters
+C05597,Lapsing
+C05598,Occasional premium
+C05599,Occasional premium
+C05600,Bargain hunters
+C05601,Occasional premium
+C05602,Bargain hunters
+C05603,Lapsing
+C05604,Lapsing
+C05605,Bargain hunters
+C05606,Lapsing
+C05607,Occasional premium
+C05608,Occasional premium
+C05609,Occasional premium
+C05610,Occasional premium
+C05611,Occasional premium
+C05612,Bargain hunters
+C05613,Occasional premium
+C05614,Bargain hunters
+C05615,Lapsing
+C05616,Bargain hunters
+C05617,Bargain hunters
+C05618,Loyal high-value
+C05619,Bargain hunters
+C05620,Occasional premium
+C05621,Bargain hunters
+C05622,Bargain hunters
+C05623,Lapsing
+C05624,Bargain hunters
+C05625,Occasional premium
+C05626,Bargain hunters
+C05627,Bargain hunters
+C05628,Bargain hunters
+C05629,Lapsing
+C05630,Bargain hunters
+C05631,Bargain hunters
+C05632,Loyal high-value
+C05633,Loyal high-value
+C05634,Loyal high-value
+C05635,Bargain hunters
+C05636,Lapsing
+C05637,Bargain hunters
+C05638,Bargain hunters
+C05639,Loyal high-value
+C05640,Occasional premium
+C05641,Occasional premium
+C05642,Occasional premium
+C05643,Lapsing
+C05644,Loyal high-value
+C05645,Lapsing
+C05646,Bargain hunters
+C05647,Loyal high-value
+C05648,Lapsing
+C05649,Occasional premium
+C05650,Occasional premium
+C05651,Lapsing
+C05652,Occasional premium
+C05653,Loyal high-value
+C05654,Loyal high-value
+C05655,Lapsing
+C05656,Lapsing
+C05657,Bargain hunters
+C05658,Bargain hunters
+C05659,Bulk buyer
+C05660,Lapsing
+C05661,Lapsing
+C05662,Bargain hunters
+C05663,Bargain hunters
+C05664,Lapsing
+C05665,Lapsing
+C05666,Occasional premium
+C05667,Bargain hunters
+C05668,Bargain hunters
+C05669,Bargain hunters
+C05670,Lapsing
+C05671,Bargain hunters
+C05672,Bargain hunters
+C05673,Lapsing
+C05674,Occasional premium
+C05675,Bargain hunters
+C05676,Lapsing
+C05677,Occasional premium
+C05678,Bargain hunters
+C05679,Loyal high-value
+C05680,Lapsing
+C05681,Lapsing
+C05682,Bargain hunters
+C05683,Lapsing
+C05684,Occasional premium
+C05685,Bargain hunters
+C05686,Occasional premium
+C05687,Lapsing
+C05688,Lapsing
+C05689,Lapsing
+C05690,Lapsing
+C05691,Occasional premium
+C05692,Occasional premium
+C05693,Bargain hunters
+C05694,Bargain hunters
+C05695,Lapsing
+C05696,Occasional premium
+C05697,Lapsing
+C05698,Lapsing
+C05699,Bargain hunters
+C05700,Lapsing
+C05701,Bargain hunters
+C05702,Bargain hunters
+C05703,Bargain hunters
+C05704,Loyal high-value
+C05705,Bargain hunters
+C05706,Lapsing
+C05707,Loyal high-value
+C05708,Loyal high-value
+C05709,Loyal high-value
+C05710,Lapsing
+C05711,Lapsing
+C05712,Occasional premium
+C05713,Loyal high-value
+C05714,Loyal high-value
+C05715,Lapsing
+C05716,Bargain hunters
+C05717,Loyal high-value
+C05718,Lapsing
+C05719,Bargain hunters
+C05720,Loyal high-value
+C05721,Occasional premium
+C05722,Loyal high-value
+C05723,Bargain hunters
+C05724,Loyal high-value
+C05725,Lapsing
+C05726,Occasional premium
+C05727,Occasional premium
+C05728,Bargain hunters
+C05729,Bargain hunters
+C05730,Loyal high-value
+C05731,Lapsing
+C05732,Occasional premium
+C05733,Occasional premium
+C05734,Loyal high-value
+C05735,Bargain hunters
+C05736,Bargain hunters
+C05737,Bargain hunters
+C05738,Loyal high-value
+C05739,Bargain hunters
+C05740,Lapsing
+C05741,Lapsing
+C05742,Loyal high-value
+C05743,Bargain hunters
+C05744,Bargain hunters
+C05745,Lapsing
+C05746,Bargain hunters
+C05747,Bargain hunters
+C05748,Bargain hunters
+C05749,Bargain hunters
+C05750,Loyal high-value
+C05751,Occasional premium
+C05752,Occasional premium
+C05753,Bargain hunters
+C05754,Occasional premium
+C05755,Lapsing
+C05756,Bargain hunters
+C05757,Occasional premium
+C05758,Occasional premium
+C05759,Occasional premium
+C05760,Loyal high-value
+C05761,Lapsing
+C05762,Lapsing
+C05763,Lapsing
+C05764,Lapsing
+C05765,Bargain hunters
+C05766,Occasional premium
+C05767,Bargain hunters
+C05768,Lapsing
+C05769,Lapsing
+C05770,Loyal high-value
+C05771,Lapsing
+C05772,Loyal high-value
+C05773,Bargain hunters
+C05774,Lapsing
+C05775,Bargain hunters
+C05776,Loyal high-value
+C05777,Occasional premium
+C05778,Bargain hunters
+C05779,Lapsing
+C05780,Bargain hunters
+C05781,Loyal high-value
+C05782,Occasional premium
+C05783,Occasional premium
+C05784,Loyal high-value
+C05785,Bargain hunters
+C05786,Lapsing
+C05787,Lapsing
+C05788,Loyal high-value
+C05789,Lapsing
+C05790,Bargain hunters
+C05791,Occasional premium
+C05792,Bargain hunters
+C05793,Occasional premium
+C05794,Occasional premium
+C05795,Lapsing
+C05796,Occasional premium
+C05797,Bargain hunters
+C05798,Bargain hunters
+C05799,Lapsing
+C05800,Occasional premium
+C05801,Bargain hunters
+C05802,Lapsing
+C05803,Occasional premium
+C05804,Lapsing
+C05805,Bargain hunters
+C05806,Bargain hunters
+C05807,Occasional premium
+C05808,Bargain hunters
+C05809,Loyal high-value
+C05810,Occasional premium
+C05811,Occasional premium
+C05812,Lapsing
+C05813,Lapsing
+C05814,Lapsing
+C05815,Bargain hunters
+C05816,Occasional premium
+C05817,Loyal high-value
+C05818,Bargain hunters
+C05819,Loyal high-value
+C05820,Loyal high-value
+C05821,Bargain hunters
+C05822,Bargain hunters
+C05823,Loyal high-value
+C05824,Occasional premium
+C05825,Lapsing
+C05826,Bargain hunters
+C05827,Lapsing
+C05828,Bargain hunters
+C05829,Lapsing
+C05830,Lapsing
+C05831,Occasional premium
+C05832,Bargain hunters
+C05833,Loyal high-value
+C05834,Occasional premium
+C05835,Lapsing
+C05836,Loyal high-value
+C05837,Loyal high-value
+C05838,Occasional premium
+C05839,Lapsing
+C05840,Lapsing
+C05841,Bargain hunters
+C05842,Lapsing
+C05843,Lapsing
+C05844,Occasional premium
+C05845,Bargain hunters
+C05846,Bargain hunters
+C05847,Bargain hunters
+C05848,Bargain hunters
+C05849,Bargain hunters
+C05850,Occasional premium
+C05851,Bargain hunters
+C05852,Lapsing
+C05853,Lapsing
+C05854,Occasional premium
+C05855,Loyal high-value
+C05856,Occasional premium
+C05857,Lapsing
+C05858,Bargain hunters
+C05859,Occasional premium
+C05860,Bargain hunters
+C05861,Loyal high-value
+C05862,Lapsing
+C05863,Lapsing
+C05864,Lapsing
+C05865,Lapsing
+C05866,Bargain hunters
+C05867,Loyal high-value
+C05868,Lapsing
+C05869,Lapsing
+C05870,Lapsing
+C05871,Lapsing
+C05872,Loyal high-value
+C05873,Loyal high-value
+C05874,Bargain hunters
+C05875,Lapsing
+C05876,Lapsing
+C05877,Loyal high-value
+C05878,Bargain hunters
+C05879,Bargain hunters
+C05880,Lapsing
+C05881,Loyal high-value
+C05882,Loyal high-value
+C05883,Occasional premium
+C05884,Bargain hunters
+C05885,Loyal high-value
+C05886,Lapsing
+C05887,Occasional premium
+C05888,Loyal high-value
+C05889,Occasional premium
+C05890,Lapsing
+C05891,Occasional premium
+C05892,Bargain hunters
+C05893,Loyal high-value
+C05894,Lapsing
+C05895,Loyal high-value
+C05896,Occasional premium
+C05897,Occasional premium
+C05898,Lapsing
+C05899,Occasional premium
+C05900,Bargain hunters
+C05901,Lapsing
+C05902,Loyal high-value
+C05903,Occasional premium
+C05904,Occasional premium
+C05905,Occasional premium
+C05906,Lapsing
+C05907,Lapsing
+C05908,Bargain hunters
+C05909,Bargain hunters
+C05910,Bargain hunters
+C05911,Lapsing
+C05912,Bargain hunters
+C05913,Lapsing
+C05914,Lapsing
+C05915,Lapsing
+C05916,Lapsing
+C05917,Lapsing
+C05918,Loyal high-value
+C05919,Lapsing
+C05920,Bargain hunters
+C05921,Loyal high-value
+C05922,Loyal high-value
+C05923,Loyal high-value
+C05924,Occasional premium
+C05925,Lapsing
+C05926,Lapsing
+C05927,Occasional premium
+C05928,Lapsing
+C05929,Lapsing
+C05930,Bargain hunters
+C05931,Lapsing
+C05932,Bargain hunters
+C05933,Lapsing
+C05934,Occasional premium
+C05935,Loyal high-value
+C05936,Loyal high-value
+C05937,Lapsing
+C05938,Lapsing
+C05939,Lapsing
+C05940,Bargain hunters
+C05941,Loyal high-value
+C05942,Bargain hunters
+C05943,Bargain hunters
+C05944,Bargain hunters
+C05945,Lapsing
+C05946,Loyal high-value
+C05947,Lapsing
+C05948,Lapsing
+C05949,Lapsing
+C05950,Lapsing
+C05951,Bargain hunters
+C05952,Bargain hunters
+C05953,Lapsing
+C05954,Loyal high-value
+C05955,Occasional premium
+C05956,Lapsing
+C05957,Bargain hunters
+C05958,Bargain hunters
+C05959,Loyal high-value
+C05960,Lapsing
+C05961,Bargain hunters
+C05962,Bargain hunters
+C05963,Loyal high-value
+C05964,Lapsing
+C05965,Loyal high-value
+C05966,Lapsing
+C05967,Occasional premium
+C05968,Lapsing
+C05969,Occasional premium
+C05970,Lapsing
+C05971,Bargain hunters
+C05972,Occasional premium
+C05973,Bargain hunters
+C05974,Occasional premium
+C05975,Occasional premium
+C05976,Occasional premium
+C05977,Bargain hunters
+C05978,Bargain hunters
+C05979,Lapsing
+C05980,Loyal high-value
+C05981,Bargain hunters
+C05982,Bargain hunters
+C05983,Occasional premium
+C05984,Lapsing
+C05985,Bargain hunters
+C05986,Lapsing
+C05987,Lapsing
+C05988,Occasional premium
+C05989,Bargain hunters
+C05990,Occasional premium
+C05991,Bargain hunters
+C05992,Lapsing
+C05993,Loyal high-value
+C05994,Lapsing
+C05995,Lapsing
+C05996,Bargain hunters
+C05997,Loyal high-value
+C05998,Bargain hunters
+C05999,Lapsing
